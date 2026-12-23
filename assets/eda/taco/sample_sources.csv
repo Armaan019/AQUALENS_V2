@@ -1,0 +1,5 @@
+image_id,file_name,url,metadata_width,metadata_height,format,width,height,components,local_file,bytes,status,error
+71,batch_1/000093.JPG,https://img.tacodataset.org/thumb/47066085544_640.jpg,2448,3264,JPEG,480,640,3,C:\Users\Armaan\AQUALENS\assets\eda\taco\samples\taco_71.jpg,70154,downloaded,
+948,batch_4/000082.JPG,https://img.tacodataset.org/thumb/33978814128_640.jpg,3264,2448,JPEG,640,480,3,C:\Users\Armaan\AQUALENS\assets\eda\taco\samples\taco_948.jpg,88107,downloaded,
+1285,batch_7/000127.JPG,https://img.tacodataset.org/thumb/33979037178_640.jpg,2448,3264,JPEG,480,640,3,C:\Users\Armaan\AQUALENS\assets\eda\taco\samples\taco_1285.jpg,128952,downloaded,
+568,batch_14/000067.jpg,https://olm-s3.s3.eu-west-1.amazonaws.com/700/IBLxkjsO24AGpFzO7iVh1q8Ky8phCTu50gSZWSqO.jpeg,3024,4032,JPEG,4032,3024,3,C:\Users\Armaan\AQUALENS\assets\eda\taco\samples\taco_568.jpg,5840776,downloaded,

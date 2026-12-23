@@ -1,0 +1,235 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Exact Lexend variable font staged locally from the ThreeUI SylvaHero Living Green bundle */
+@font-face {
+  font-family: "Lexend";
+  src: url("/landing-pages/inner-green-assets/lexend-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --font-display: "Lexend", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Lexend", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Underwater-Green palette blending Sylva botanical calm with ocean depth */
+  --color-moss-deep: #042421;
+  --color-moss-canvas: #062f2c;
+  --color-moss-field: #083d38;
+  --color-moss-panel: #083a35;
+  --color-moss-line: rgba(168, 232, 213, 0.16);
+  --color-bone-card: #e7f0d9;
+  --color-bone-ink: #062f2c;
+  --color-bone-muted: #2d5d56;
+  --color-sage: #39c6b0;
+  --color-sage-bright: #a8e8d5;
+  --color-teal: #087f78;
+  --color-ochre: #e2b66d;
+  --color-clay: #dc8776;
+  --color-ink: #ffffff;
+  --color-ink-soft: rgba(231, 240, 217, 0.78);
+  --color-ink-faint: rgba(168, 232, 213, 0.56);
+}
+
+@layer base {
+  html {
+    background-color: #062f2c;
+    color: #ffffff;
+    font-family: "Lexend", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight: 300;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(68% 42% at 50% 0%, rgba(57, 198, 176, 0.14) 0%, rgba(8, 127, 120, 0.06) 36%, rgba(6, 47, 44, 0) 72%),
+      radial-gradient(56% 48% at 88% 85%, rgba(8, 127, 120, 0.11) 0%, rgba(6, 47, 44, 0) 70%),
+      linear-gradient(180deg, #083d38 0%, #062f2c 42%, #052623 100%);
+    color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Lexend", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight: 300;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #a8e8d5;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.shader-frame {
+  position: relative;
+  width: 100%;
+  background: #062f2c;
+}
+
+/* Underwater-Green glass dock matching SylvaHero's translucent chrome */
+.sylva-glass {
+  background: rgba(6, 47, 44, 0.80);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Subtle ambient sunlight shafts behind secondary views */
+.aq-backdrop-ray {
+  position: absolute;
+  top: -12%;
+  height: 112%;
+  transform-origin: top center;
+  background: linear-gradient(
+    180deg,
+    rgba(168, 232, 213, 0.09) 0%,
+    rgba(57, 198, 176, 0.035) 36%,
+    rgba(8, 127, 120, 0.01) 66%,
+    rgba(6, 47, 44, 0) 100%
+  );
+  filter: blur(22px);
+  will-change: transform, opacity;
+}
+
+.aq-backdrop-ray--a {
+  left: 10%;
+  width: 14%;
+  transform: rotate(14deg);
+  animation: aqBackdropRayA 24s ease-in-out infinite alternate;
+}
+
+.aq-backdrop-ray--b {
+  left: 46%;
+  width: 18%;
+  transform: rotate(6deg);
+  animation: aqBackdropRayB 28s ease-in-out -7s infinite alternate;
+}
+
+.aq-backdrop-ray--c {
+  left: 78%;
+  width: 12%;
+  transform: rotate(-8deg);
+  animation: aqBackdropRayA 26s ease-in-out -11s infinite alternate;
+}
+
+@keyframes aqBackdropRayA {
+  from {
+    transform: rotate(12deg) translateX(-1%);
+    opacity: 0.55;
+  }
+  to {
+    transform: rotate(16deg) translateX(1.5%);
+    opacity: 0.85;
+  }
+}
+
+@keyframes aqBackdropRayB {
+  from {
+    transform: rotate(4deg) translateX(1.2%);
+    opacity: 0.45;
+  }
+  to {
+    transform: rotate(9deg) translateX(-1.4%);
+    opacity: 0.78;
+  }
+}
+
+/* Subtle aqua-tuned slider */
+input[type="range"].aqua-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(168, 232, 213, 0.22);
+  outline: none;
+}
+
+input[type="range"].aqua-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  border-radius: 999px;
+  background: #a8e8d5;
+  border: 2px solid #062f2c;
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].aqua-range::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #e7f0d9;
+}
+
+input[type="range"].aqua-range::-moz-range-thumb {
+  width: 15px;
+  height: 15px;
+  border-radius: 999px;
+  background: #a8e8d5;
+  border: 2px solid #062f2c;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .aq-backdrop-ray {
+    animation: none !important;
+  }
+}
+
+@keyframes surfaceEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-enter {
+  animation: surfaceEnter 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #052623;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0e5a54;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #177870;
+}

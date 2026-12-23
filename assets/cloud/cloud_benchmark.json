@@ -1,0 +1,34 @@
+{
+  "generated_utc": "2026-12-16T15:58:52.471895+00:00",
+  "environment": "isolated local .venv-cloud; this is not yet the public Streamlit host",
+  "python": "3.11.18",
+  "torch": "2.11.0+cpu",
+  "cuda_available": false,
+  "nvidia_packages": [
+    "nvidia-ml-py"
+  ],
+  "cuda_runtime_packages": [],
+  "model": "trash_mbari_09072023_640imgsz_50epochs_yolov8.pt",
+  "model_sha256": "deebcced65ec08042d982522dd5326b0137b0b7935bf41ed51a10e714d54226e",
+  "fresh_download_verified": true,
+  "fresh_download_ms": 18861.84,
+  "inference_image_size": 640,
+  "confidence_threshold": 0.25,
+  "cpu_threads": 2,
+  "warmup_inference_ms": 3146.31,
+  "measured_runs_ms": [
+    6994.68,
+    7063.97,
+    7188.64
+  ],
+  "mean_inference_ms": 7082.43,
+  "min_inference_ms": 6994.68,
+  "max_inference_ms": 7188.64,
+  "repeat_detection_consistent": true,
+  "waste_count": 11,
+  "non_waste_count": 0,
+  "max_pairwise_same_class_iou": 0.01476,
+  "rss_after_inference_mib": 878.12,
+  "total_benchmark_seconds": 44.85,
+  "accuracy_note": "Timing/counts are not accuracy. Labelled metrics are documented separately."
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "project": "AQUALENS \u2014 AI Marine Waste Detection and Monitoring System",
+  "generated_utc": "2026-12-16T15:23:06.001501+00:00",
+  "model": {
+    "name": "FathomNet Marine Trash Detector",
+    "checkpoint": "trash_mbari_09072023_640imgsz_50epochs_yolov8.pt",
+    "source": "https://huggingface.co/FathomNet/trash-detector",
+    "license": "CC BY 4.0 (model card)"
+  },
+  "runtime": {
+    "selected_device": "cuda",
+    "fallback_reason": null,
+    "inference_ms": 91.45119999811868
+  },
+  "image": {
+    "filename": "blurry_marine_trash.jpg",
+    "original_format": "JPEG",
+    "original_size": [
+      1280,
+      849
+    ],
+    "processed_size": [
+      1280,
+      849
+    ],
+    "file_bytes": 97778,
+    "resized": false,
+    "quality_heuristics": {
+      "brightness": 153.14319511925794,
+      "blur_score": 2.0153415311658276,
+      "is_dark": false,
+      "is_blurry": true,
+      "is_overexposed": false,
+      "is_low_resolution": false,
+      "warnings": [
+        "The image has little sharp detail; detections may be unreliable."
+      ]
+    },
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beach_strewn_with_plastic_debris_(8080500982).jpg (locally blurred with radius 5)"
+  },
+  "parameters": {
+    "confidence_threshold": 0.25,
+    "image_size": 640
+  },
+  "counts": {
+    "waste": 3,
+    "non_waste_context": 0,
+    "all_model_detections": 3,
+    "low_confidence_waste": 1
+  },
+  "detections": [
+    {
+      "object_id": 1,
+      "class_id": 0,
+      "label": "trash",
+      "confidence": 0.841072,
+      "confidence_percent": 84.11,
+      "low_confidence": false,
+      "x1": 556.42,
+      "y1": 440.6,
+      "x2": 666.07,
+      "y2": 532.96,
+      "location": "center",
+      "counted_as_waste": true
+    },
+    {
+      "object_id": 2,
+      "class_id": 0,
+      "label": "trash",
+      "confidence": 0.686756,
+      "confidence_percent": 68.68,
+      "low_confidence": false,
+      "x1": 512.72,
+      "y1": 536.73,
+      "x2": 606.96,
+      "y2": 608.51,
+      "location": "lower center",
+      "counted_as_waste": true
+    },
+    {
+      "object_id": 3,
+      "class_id": 0,
+      "label": "trash",
+      "confidence": 0.390691,
+      "confidence_percent": 39.07,
+      "low_confidence": true,
+      "x1": 1165.41,
+      "y1": 353.06,
+      "x2": 1245.14,
+      "y2": 424.46,
+      "location": "middle right",
+      "counted_as_waste": true
+    }
+  ],
+  "limitations": [
+    "The trash class is broad; detections are not material-specific.",
+    "A no-detection result does not prove an environment is free of waste.",
+    "Human verification is required before cleanup or research use."
+  ],
+  "environmental_report": "## Environmental observation\n\nAQUALENS identified 3 visible object(s) assigned to the detector's broad **trash** class at or above the selected 25% confidence threshold.\n\n1. **center** \u2014 84% model confidence.\n2. **lower center** \u2014 69% model confidence.\n3. **middle right** \u2014 39% model confidence \u00b7 **low confidence**.\n\n### Interpretation\n\nThe returned confidence scores range from **39%\u201384%**. These scores are detector confidence, not pollution severity or classification accuracy. Review each box before using the observation for cleanup or research.\n\n### Suggested action\n\nIf a person confirms the marked objects are waste, record the location and use safe, locally appropriate cleanup practices. Repeat imaging at documented locations for monitoring.\n\n### Scope\n\nAQUALENS detects visible objects assigned to the model's broad **trash** class. It does not identify material types, microplastics, chemical contamination, or the condition of an entire water body from one photograph.\n\n**Low-confidence warning:** 1 waste prediction(s) score below 50%. Review these boxes especially carefully; they are not confirmed waste.\n\n**Image-quality caution:** The image has little sharp detail; detections may be unreliable."
+}

@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "project": "AQUALENS \u2014 AI Marine Waste Detection and Monitoring System",
+  "generated_utc": "2026-12-16T15:23:05.768736+00:00",
+  "model": {
+    "name": "FathomNet Marine Trash Detector",
+    "checkpoint": "trash_mbari_09072023_640imgsz_50epochs_yolov8.pt",
+    "source": "https://huggingface.co/FathomNet/trash-detector",
+    "license": "CC BY 4.0 (model card)"
+  },
+  "runtime": {
+    "selected_device": "cuda",
+    "fallback_reason": null,
+    "inference_ms": 112.27729999882285
+  },
+  "image": {
+    "filename": "marine_fish.jpg",
+    "original_format": "JPEG",
+    "original_size": [
+      2560,
+      1920
+    ],
+    "processed_size": [
+      2560,
+      1920
+    ],
+    "file_bytes": 456584,
+    "resized": false,
+    "quality_heuristics": {
+      "brightness": 125.94746134440105,
+      "blur_score": 303.4448030381991,
+      "is_dark": false,
+      "is_blurry": false,
+      "is_overexposed": false,
+      "is_low_resolution": false,
+      "warnings": []
+    },
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chromis_reef_fish_and_staghorn_coral_underwater_scenic.jpg"
+  },
+  "parameters": {
+    "confidence_threshold": 0.25,
+    "image_size": 640
+  },
+  "counts": {
+    "waste": 6,
+    "non_waste_context": 6,
+    "all_model_detections": 12,
+    "low_confidence_waste": 0
+  },
+  "detections": [
+    {
+      "object_id": 1,
+      "class_id": 0,
+      "label": "trash",
+      "confidence": 0.762897,
+      "confidence_percent": 76.29,
+      "low_confidence": false,
+      "x1": 813.56,
+      "y1": 293.74,
+      "x2": 1021.68,
+      "y2": 467.83,
+      "location": "upper center",
+      "counted_as_waste": true
+    },
+    {
+      "object_id": 2,
+      "class_id": 0,
+      "label": "trash",
+      "confidence": 0.739008,
+      "confidence_percent": 73.9,
+      "low_confidence": false,
+      "x1": 815.15,
+      "y1": 1351.27,
+      "x2": 914.29,
+      "y2": 1509.31,
+      "location": "lower center",
+      "counted_as_waste": true
+    },
+    {
+      "object_id": 3,
+      "class_id": 0,
+      "label": "trash",
+      "confidence": 0.726146,
+      "confidence_percent": 72.61,
+      "low_confidence": false,
+      "x1": 1720.05,
+      "y1": 5.45,
+      "x2": 1806.85,
+      "y2": 201.17,
+      "location": "upper right",
+      "counted_as_waste": true
+    },
+    {
+      "object_id": 4,
+      "class_id": 0,
+      "label": "trash",
+      "confidence": 0.712229,
+      "confidence_percent": 71.22,
+      "low_confidence": false,
+      "x1": 1928.16,
+      "y1": 0.66,
+      "x2": 2033.68,
+      "y2": 128.63,
+      "location": "upper right",
+      "counted_as_waste": true
+    },
+    {
+      "object_id": 5,
+      "class_id": 0,
+      "label": "trash",
+      "confidence": 0.656403,
+      "confidence_percent": 65.64,
+      "low_confidence": false,
+      "x1": 2452.61,
+      "y1": 74.99,
+      "x2": 2558.27,
+      "y2": 237.99,
+      "location": "upper right",
+      "counted_as_waste": true
+    },
+    {
+      "object_id": 6,
+      "class_id": 0,
+      "label": "trash",
+      "confidence": 0.501535,
+      "confidence_percent": 50.15,
+      "low_confidence": false,
+      "x1": 1495.03,
+      "y1": 122.25,
+      "x2": 1574.95,
+      "y2": 261.32,
+      "location": "upper center",
+      "counted_as_waste": true
+    },
+    {
+      "object_id": 7,
+      "class_id": 4,
+      "label": "fish",
+      "confidence": 0.830086,
+      "confidence_percent": 83.01,
+      "low_confidence": false,
+      "x1": 853.97,
+      "y1": 55.85,
+      "x2": 1070.48,
+      "y2": 161.5,
+      "location": "upper center",
+      "counted_as_waste": false
+    },
+    {
+      "object_id": 8,
+      "class_id": 11,
+      "label": "jellyfish",
+      "confidence": 0.585342,
+      "confidence_percent": 58.53,
+      "low_confidence": false,
+      "x1": 1670.6,
+      "y1": 498.32,
+      "x2": 1739.34,
+      "y2": 572.26,
+      "location": "upper center",
+      "counted_as_waste": false
+    },
+    {
+      "object_id": 9,
+      "class_id": 4,
+      "label": "fish",
+      "confidence": 0.445297,
+      "confidence_percent": 44.53,
+      "low_confidence": true,
+      "x1": 213.01,
+      "y1": 480.87,
+      "x2": 363.47,
+      "y2": 568.7,
+      "location": "upper left",
+      "counted_as_waste": false
+    },
+    {
+      "object_id": 10,
+      "class_id": 4,
+      "label": "fish",
+      "confidence": 0.359951,
+      "confidence_percent": 36.0,
+      "low_confidence": true,
+      "x1": 2476.06,
+      "y1": 749.86,
+      "x2": 2559.87,
+      "y2": 928.4,
+      "location": "middle right",
+      "counted_as_waste": false
+    },
+    {
+      "object_id": 11,
+      "class_id": 4,
+      "label": "fish",
+      "confidence": 0.30515,
+      "confidence_percent": 30.51,
+      "low_confidence": true,
+      "x1": 2261.68,
+      "y1": 89.02,
+      "x2": 2410.37,
+      "y2": 206.78,
+      "location": "upper right",
+      "counted_as_waste": false
+    },
+    {
+      "object_id": 12,
+      "class_id": 4,
+      "label": "fish",
+      "confidence": 0.268433,
+      "confidence_percent": 26.84,
+      "low_confidence": true,
+      "x1": 749.8,
+      "y1": 552.37,
+      "x2": 884.45,
+      "y2": 625.67,
+      "location": "upper left",
+      "counted_as_waste": false
+    }
+  ],
+  "limitations": [
+    "The trash class is broad; detections are not material-specific.",
+    "A no-detection result does not prove an environment is free of waste.",
+    "Human verification is required before cleanup or research use."
+  ],
+  "environmental_report": "## Environmental observation\n\nAQUALENS identified 6 visible object(s) assigned to the detector's broad **trash** class at or above the selected 25% confidence threshold.\n\n1. **upper center** \u2014 76% model confidence.\n2. **lower center** \u2014 74% model confidence.\n3. **upper right** \u2014 73% model confidence.\n4. **upper right** \u2014 71% model confidence.\n5. **upper right** \u2014 66% model confidence.\n6. **upper center** \u2014 50% model confidence.\n\n### Interpretation\n\nThe returned confidence scores range from **50%\u201376%**. These scores are detector confidence, not pollution severity or classification accuracy. Review each box before using the observation for cleanup or research.\n\n### Suggested action\n\nIf a person confirms the marked objects are waste, record the location and use safe, locally appropriate cleanup practices. Repeat imaging at documented locations for monitoring.\n\n### Scope\n\nAQUALENS detects visible objects assigned to the model's broad **trash** class. It does not identify material types, microplastics, chemical contamination, or the condition of an entire water body from one photograph.\n\n**Model context:** 6 non-trash detection(s) were kept separate and were not counted as waste."
+}

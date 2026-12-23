@@ -1,0 +1,354 @@
+{
+  "source": {
+    "url": "https://raw.githubusercontent.com/pedropro/TACO/master/data/annotations.json",
+    "local_file": "C:\\Users\\Armaan\\AQUALENS\\docs\\sources\\taco_annotations.json",
+    "sha256": "812c2e3f0d336b437f276597715de2abb08bb8a641599c45f593d233ec66457b",
+    "official_tree_sha": "70479ad9adc3da971a8ae75ac97eb1026910eec7"
+  },
+  "dataset": {
+    "images": 1500,
+    "annotations": 4784,
+    "categories": 60,
+    "images_without_annotations": 0,
+    "scene_categories": 7,
+    "scene_annotations": 4296
+  },
+  "data_quality": {
+    "unique_annotation_ids": 4782,
+    "duplicate_id_values": 2,
+    "duplicate_rows_beyond_first": 2,
+    "identical_duplicate_groups": 0,
+    "conflicting_duplicate_groups": 2,
+    "handling": "All annotation rows retained; duplicate IDs are reported for review, not silently deduplicated.",
+    "unresolved_scene_background_references": 114,
+    "scene_category_mapping": {
+      "0": "Clean",
+      "1": "Indoor, Man-made",
+      "2": "Pavement",
+      "3": "Sand, Dirt, Pebbles",
+      "4": "Trash",
+      "5": "Vegetation",
+      "6": "Water"
+    }
+  },
+  "duplicate_annotation_ids": [
+    {
+      "annotation_id": 309,
+      "copies": 2,
+      "image_ids": "[93, 101]",
+      "category_ids": "[59, 5]",
+      "identical": false
+    },
+    {
+      "annotation_id": 4040,
+      "copies": 2,
+      "image_ids": "[1281, 1300]",
+      "category_ids": "[59, 58]",
+      "identical": false
+    }
+  ],
+  "resolution": {
+    "unique_resolutions": 54,
+    "width_min": 842,
+    "width_median": 2448.0,
+    "width_mean": 2824.88,
+    "width_max": 6000,
+    "height_min": 474,
+    "height_median": 3264.0,
+    "height_mean": 3222.83,
+    "height_max": 5312,
+    "megapixels_min": 0.39911,
+    "megapixels_median": 7.99027,
+    "megapixels_max": 24.0
+  },
+  "class_imbalance": {
+    "positive_classes": 59,
+    "zero_annotation_classes": 1,
+    "largest_class_annotations": 667,
+    "smallest_positive_class_annotations": 1,
+    "max_min_positive_ratio": 667.0,
+    "largest_class_share_percent": 13.9423
+  },
+  "top_classes": [
+    {
+      "category_id": 59,
+      "name": "Cigarette",
+      "supercategory": "Cigarette",
+      "annotation_count": 667,
+      "image_count": 227,
+      "percent_of_annotations": 13.9423
+    },
+    {
+      "category_id": 58,
+      "name": "Unlabeled litter",
+      "supercategory": "Unlabeled litter",
+      "annotation_count": 517,
+      "image_count": 269,
+      "percent_of_annotations": 10.8069
+    },
+    {
+      "category_id": 36,
+      "name": "Plastic film",
+      "supercategory": "Plastic bag & wrapper",
+      "annotation_count": 451,
+      "image_count": 310,
+      "percent_of_annotations": 9.4273
+    },
+    {
+      "category_id": 5,
+      "name": "Clear plastic bottle",
+      "supercategory": "Bottle",
+      "annotation_count": 285,
+      "image_count": 225,
+      "percent_of_annotations": 5.9574
+    },
+    {
+      "category_id": 29,
+      "name": "Other plastic",
+      "supercategory": "Other plastic",
+      "annotation_count": 273,
+      "image_count": 171,
+      "percent_of_annotations": 5.7065
+    },
+    {
+      "category_id": 39,
+      "name": "Other plastic wrapper",
+      "supercategory": "Plastic bag & wrapper",
+      "annotation_count": 260,
+      "image_count": 184,
+      "percent_of_annotations": 5.4348
+    },
+    {
+      "category_id": 12,
+      "name": "Drink can",
+      "supercategory": "Can",
+      "annotation_count": 229,
+      "image_count": 151,
+      "percent_of_annotations": 4.7868
+    },
+    {
+      "category_id": 7,
+      "name": "Plastic bottle cap",
+      "supercategory": "Bottle cap",
+      "annotation_count": 209,
+      "image_count": 185,
+      "percent_of_annotations": 4.3687
+    },
+    {
+      "category_id": 55,
+      "name": "Plastic straw",
+      "supercategory": "Straw",
+      "annotation_count": 157,
+      "image_count": 110,
+      "percent_of_annotations": 3.2818
+    },
+    {
+      "category_id": 9,
+      "name": "Broken glass",
+      "supercategory": "Broken glass",
+      "annotation_count": 138,
+      "image_count": 15,
+      "percent_of_annotations": 2.8846
+    }
+  ],
+  "supercategories": [
+    {
+      "supercategory": "Plastic bag & wrapper",
+      "annotation_count": 850,
+      "percent_of_annotations": 17.7676
+    },
+    {
+      "supercategory": "Cigarette",
+      "annotation_count": 667,
+      "percent_of_annotations": 13.9423
+    },
+    {
+      "supercategory": "Unlabeled litter",
+      "annotation_count": 517,
+      "percent_of_annotations": 10.8069
+    },
+    {
+      "supercategory": "Bottle",
+      "annotation_count": 439,
+      "percent_of_annotations": 9.1764
+    },
+    {
+      "supercategory": "Bottle cap",
+      "annotation_count": 289,
+      "percent_of_annotations": 6.041
+    },
+    {
+      "supercategory": "Can",
+      "annotation_count": 273,
+      "percent_of_annotations": 5.7065
+    },
+    {
+      "supercategory": "Other plastic",
+      "annotation_count": 273,
+      "percent_of_annotations": 5.7065
+    },
+    {
+      "supercategory": "Carton",
+      "annotation_count": 251,
+      "percent_of_annotations": 5.2467
+    },
+    {
+      "supercategory": "Cup",
+      "annotation_count": 192,
+      "percent_of_annotations": 4.0134
+    },
+    {
+      "supercategory": "Straw",
+      "annotation_count": 161,
+      "percent_of_annotations": 3.3654
+    },
+    {
+      "supercategory": "Paper",
+      "annotation_count": 148,
+      "percent_of_annotations": 3.0936
+    },
+    {
+      "supercategory": "Broken glass",
+      "annotation_count": 138,
+      "percent_of_annotations": 2.8846
+    },
+    {
+      "supercategory": "Styrofoam piece",
+      "annotation_count": 112,
+      "percent_of_annotations": 2.3411
+    },
+    {
+      "supercategory": "Pop tab",
+      "annotation_count": 99,
+      "percent_of_annotations": 2.0694
+    },
+    {
+      "supercategory": "Lid",
+      "annotation_count": 87,
+      "percent_of_annotations": 1.8186
+    },
+    {
+      "supercategory": "Plastic container",
+      "annotation_count": 72,
+      "percent_of_annotations": 1.505
+    },
+    {
+      "supercategory": "Aluminium foil",
+      "annotation_count": 62,
+      "percent_of_annotations": 1.296
+    },
+    {
+      "supercategory": "Plastic utensils",
+      "annotation_count": 37,
+      "percent_of_annotations": 0.7734
+    },
+    {
+      "supercategory": "Rope & strings",
+      "annotation_count": 29,
+      "percent_of_annotations": 0.6062
+    },
+    {
+      "supercategory": "Paper bag",
+      "annotation_count": 27,
+      "percent_of_annotations": 0.5644
+    },
+    {
+      "supercategory": "Scrap metal",
+      "annotation_count": 20,
+      "percent_of_annotations": 0.4181
+    },
+    {
+      "supercategory": "Food waste",
+      "annotation_count": 8,
+      "percent_of_annotations": 0.1672
+    },
+    {
+      "supercategory": "Squeezable tube",
+      "annotation_count": 7,
+      "percent_of_annotations": 0.1463
+    },
+    {
+      "supercategory": "Shoe",
+      "annotation_count": 7,
+      "percent_of_annotations": 0.1463
+    },
+    {
+      "supercategory": "Blister pack",
+      "annotation_count": 7,
+      "percent_of_annotations": 0.1463
+    },
+    {
+      "supercategory": "Glass jar",
+      "annotation_count": 6,
+      "percent_of_annotations": 0.1254
+    },
+    {
+      "supercategory": "Plastic glooves",
+      "annotation_count": 4,
+      "percent_of_annotations": 0.0836
+    },
+    {
+      "supercategory": "Battery",
+      "annotation_count": 2,
+      "percent_of_annotations": 0.0418
+    }
+  ],
+  "sample_downloads": [
+    {
+      "image_id": 71,
+      "file_name": "batch_1/000093.JPG",
+      "url": "https://img.tacodataset.org/thumb/47066085544_640.jpg",
+      "metadata_width": 2448,
+      "metadata_height": 3264,
+      "format": "JPEG",
+      "width": 480,
+      "height": 640,
+      "components": 3,
+      "local_file": "C:\\Users\\Armaan\\AQUALENS\\assets\\eda\\taco\\samples\\taco_71.jpg",
+      "bytes": 70154,
+      "status": "downloaded"
+    },
+    {
+      "image_id": 948,
+      "file_name": "batch_4/000082.JPG",
+      "url": "https://img.tacodataset.org/thumb/33978814128_640.jpg",
+      "metadata_width": 3264,
+      "metadata_height": 2448,
+      "format": "JPEG",
+      "width": 640,
+      "height": 480,
+      "components": 3,
+      "local_file": "C:\\Users\\Armaan\\AQUALENS\\assets\\eda\\taco\\samples\\taco_948.jpg",
+      "bytes": 88107,
+      "status": "downloaded"
+    },
+    {
+      "image_id": 1285,
+      "file_name": "batch_7/000127.JPG",
+      "url": "https://img.tacodataset.org/thumb/33979037178_640.jpg",
+      "metadata_width": 2448,
+      "metadata_height": 3264,
+      "format": "JPEG",
+      "width": 480,
+      "height": 640,
+      "components": 3,
+      "local_file": "C:\\Users\\Armaan\\AQUALENS\\assets\\eda\\taco\\samples\\taco_1285.jpg",
+      "bytes": 128952,
+      "status": "downloaded"
+    },
+    {
+      "image_id": 568,
+      "file_name": "batch_14/000067.jpg",
+      "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/700/IBLxkjsO24AGpFzO7iVh1q8Ky8phCTu50gSZWSqO.jpeg",
+      "metadata_width": 3024,
+      "metadata_height": 4032,
+      "format": "JPEG",
+      "width": 4032,
+      "height": 3024,
+      "components": 3,
+      "local_file": "C:\\Users\\Armaan\\AQUALENS\\assets\\eda\\taco\\samples\\taco_568.jpg",
+      "bytes": 5840776,
+      "status": "downloaded"
+    }
+  ]
+}

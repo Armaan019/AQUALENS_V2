@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570">
+<rect width="100%" height="100%" fill="#061a2b"/>
+<text x="30" y="38" fill="#f3f8fa" font-family="sans-serif" font-size="22">TACO class annotations (top 15)</text>
+<text x="30" y="62" fill="#9ab5c4" font-family="sans-serif" font-size="12">Computed directly from the official TACO annotation JSON</text>
+<text x="30" y="99" fill="#dbeafe" font-family="sans-serif" font-size="12">Cigarette</text>
+<rect x="430" y="85" width="560.00" height="18" rx="4" fill="#52e0d0"/>
+<text x="1000.00" y="99" fill="#f3f8fa" font-family="monospace" font-size="12">667</text>
+<text x="30" y="131" fill="#dbeafe" font-family="sans-serif" font-size="12">Unlabeled litter</text>
+<rect x="430" y="117" width="434.06" height="18" rx="4" fill="#52e0d0"/>
+<text x="874.06" y="131" fill="#f3f8fa" font-family="monospace" font-size="12">517</text>
+<text x="30" y="163" fill="#dbeafe" font-family="sans-serif" font-size="12">Plastic film</text>
+<rect x="430" y="149" width="378.65" height="18" rx="4" fill="#52e0d0"/>
+<text x="818.65" y="163" fill="#f3f8fa" font-family="monospace" font-size="12">451</text>
+<text x="30" y="195" fill="#dbeafe" font-family="sans-serif" font-size="12">Clear plastic bottle</text>
+<rect x="430" y="181" width="239.28" height="18" rx="4" fill="#52e0d0"/>
+<text x="679.28" y="195" fill="#f3f8fa" font-family="monospace" font-size="12">285</text>
+<text x="30" y="227" fill="#dbeafe" font-family="sans-serif" font-size="12">Other plastic</text>
+<rect x="430" y="213" width="229.21" height="18" rx="4" fill="#52e0d0"/>
+<text x="669.21" y="227" fill="#f3f8fa" font-family="monospace" font-size="12">273</text>
+<text x="30" y="259" fill="#dbeafe" font-family="sans-serif" font-size="12">Other plastic wrapper</text>
+<rect x="430" y="245" width="218.29" height="18" rx="4" fill="#52e0d0"/>
+<text x="658.29" y="259" fill="#f3f8fa" font-family="monospace" font-size="12">260</text>
+<text x="30" y="291" fill="#dbeafe" font-family="sans-serif" font-size="12">Drink can</text>
+<rect x="430" y="277" width="192.26" height="18" rx="4" fill="#52e0d0"/>
+<text x="632.26" y="291" fill="#f3f8fa" font-family="monospace" font-size="12">229</text>
+<text x="30" y="323" fill="#dbeafe" font-family="sans-serif" font-size="12">Plastic bottle cap</text>
+<rect x="430" y="309" width="175.47" height="18" rx="4" fill="#52e0d0"/>
+<text x="615.47" y="323" fill="#f3f8fa" font-family="monospace" font-size="12">209</text>
+<text x="30" y="355" fill="#dbeafe" font-family="sans-serif" font-size="12">Plastic straw</text>
+<rect x="430" y="341" width="131.81" height="18" rx="4" fill="#52e0d0"/>
+<text x="571.81" y="355" fill="#f3f8fa" font-family="monospace" font-size="12">157</text>
+<text x="30" y="387" fill="#dbeafe" font-family="sans-serif" font-size="12">Broken glass</text>
+<rect x="430" y="373" width="115.86" height="18" rx="4" fill="#52e0d0"/>
+<text x="555.86" y="387" fill="#f3f8fa" font-family="monospace" font-size="12">138</text>
+<text x="30" y="419" fill="#dbeafe" font-family="sans-serif" font-size="12">Styrofoam piece</text>
+<rect x="430" y="405" width="94.03" height="18" rx="4" fill="#52e0d0"/>
+<text x="534.03" y="419" fill="#f3f8fa" font-family="monospace" font-size="12">112</text>
+<text x="30" y="451" fill="#dbeafe" font-family="sans-serif" font-size="12">Disposable plastic cup</text>
+<rect x="430" y="437" width="87.32" height="18" rx="4" fill="#52e0d0"/>
+<text x="527.32" y="451" fill="#f3f8fa" font-family="monospace" font-size="12">104</text>
+<text x="30" y="483" fill="#dbeafe" font-family="sans-serif" font-size="12">Glass bottle</text>
+<rect x="430" y="469" width="87.32" height="18" rx="4" fill="#52e0d0"/>
+<text x="527.32" y="483" fill="#f3f8fa" font-family="monospace" font-size="12">104</text>
+<text x="30" y="515" fill="#dbeafe" font-family="sans-serif" font-size="12">Pop tab</text>
+<rect x="430" y="501" width="83.12" height="18" rx="4" fill="#52e0d0"/>
+<text x="523.12" y="515" fill="#f3f8fa" font-family="monospace" font-size="12">99</text>
+<text x="30" y="547" fill="#dbeafe" font-family="sans-serif" font-size="12">Other carton</text>
+<rect x="430" y="533" width="78.08" height="18" rx="4" fill="#52e0d0"/>
+<text x="518.08" y="547" fill="#f3f8fa" font-family="monospace" font-size="12">93</text>
+</svg>

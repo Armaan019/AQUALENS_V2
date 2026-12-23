@@ -1,0 +1,10 @@
+.venv
+tools
+.git
+.pytest_cache
+__pycache__
+outputs
+evidence
+models/*.pt
+docs/sources
+*.zip

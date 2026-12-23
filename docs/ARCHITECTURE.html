@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AQUALENS — System Architecture</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#020617;color:#dbeafe;font:14px/1.5 Consolas,'Courier New',monospace;padding:28px}header{display:flex;align-items:center;gap:12px;margin-bottom:8px}.pulse{width:10px;height:10px;border-radius:50%;background:#22d3ee;box-shadow:0 0 16px #22d3ee;animation:p 2s infinite}@keyframes p{50%{opacity:.35}}h1{font-size:25px;letter-spacing:1px;margin:0;color:#f0f9ff}.sub{color:#94a3b8;margin:0 0 20px}.diagram{background:#020617;border:1px solid #1e293b;border-radius:14px;overflow:hidden;margin:16px 0 22px}svg{display:block;width:100%;height:auto}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:#0f172a;border:1px solid #1e293b;border-radius:10px;padding:16px}.card h3{font-size:13px;margin:0 0 8px;color:#e2e8f0}.card ul{margin:0;padding-left:18px;color:#94a3b8;font-size:11px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px}.cyan{background:#22d3ee}.green{background:#34d399}.rose{background:#fb7185}.section-title{font-size:16px;color:#e2e8f0;margin:24px 0 6px}.note{font-size:11px;color:#94a3b8}footer{color:#64748b;font-size:10px;margin-top:20px}@media(max-width:760px){body{padding:14px}.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><span class="pulse"></span><h1>AQUALENS / SYSTEM ARCHITECTURE</h1></header>
+<p class="sub">Real inference pipeline · trash-only counting · local GPU with CPU fallback · optional CPU Docker deployment</p>
+<div class="diagram">
+<svg viewBox="0 0 1200 650" role="img" aria-label="AQUALENS system architecture diagram">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width=".5"/></pattern>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker>
+<marker id="roseArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fb7185"/></marker>
+<style>.name{fill:#e0f2fe;font:600 14px Consolas}.sub{fill:#94a3b8;font:10px Consolas}.tiny{fill:#94a3b8;font:9px Consolas}.label{fill:#67e8f9;font:10px Consolas;letter-spacing:1px}.flow{stroke:#22d3ee;stroke-width:1.6;fill:none;marker-end:url(#arrow)}.secure{stroke:#fb7185;stroke-width:1.4;stroke-dasharray:5 5;fill:none;marker-end:url(#roseArrow)}</style>
+</defs>
+<rect width="1200" height="650" fill="#020617"/><rect width="1200" height="650" fill="url(#grid)"/>
+<text x="35" y="35" class="label">PERCEPTION → DECISION → INSPECTABLE ACTION</text>
+<rect x="465" y="50" width="280" height="450" rx="12" fill="none" stroke="#fb7185" stroke-dasharray="6 5"/>
+<text x="480" y="72" fill="#fb7185" font-size="10">LOCAL VALIDATION + INFERENCE BOUNDARY</text>
+<!-- arrows -->
+<path class="flow" d="M200 245H245"/><path class="flow" d="M450 220H480V125H495"/>
+<path class="flow" d="M600 160V205"/><path class="flow" d="M600 310V355"/>
+<path class="flow" d="M705 405H745V280H765"/>
+<path class="flow" d="M865 120V205"/>
+<path class="flow" d="M1010 255H970V265H705"/>
+<path class="flow" d="M765 345H725V430H450V295H445"/>
+<path class="secure" d="M450 160H465"/>
+<!-- user -->
+<rect x="35" y="205" width="165" height="80" rx="6" fill="#0f172a"/><rect x="35" y="205" width="165" height="80" rx="6" fill="rgba(30,41,59,.5)" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="55" y="238" class="name">User / Reviewer</text><text x="55" y="258" class="sub">Photograph + settings</text><text x="55" y="274" class="sub">Human verification</text>
+<!-- frontend -->
+<rect x="250" y="140" width="200" height="215" rx="6" fill="#0f172a"/><rect x="250" y="140" width="200" height="215" rx="6" fill="rgba(8,51,68,.4)" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="270" y="170" class="name">Streamlit UI</text><text x="270" y="195" class="sub">Upload / bundled samples</text><text x="270" y="218" class="sub">Threshold + device</text><text x="270" y="241" class="sub">Original ↔ annotated</text><text x="270" y="264" class="sub">Tables + Plotly</text><text x="270" y="287" class="sub">Environmental report</text><text x="270" y="310" class="sub">PNG / CSV / JSON / MD</text><text x="270" y="337" class="tiny">Session state = current scan</text>
+<!-- validation -->
+<rect x="500" y="90" width="200" height="75" rx="6" fill="#0f172a"/><rect x="500" y="90" width="200" height="75" rx="6" fill="rgba(6,78,59,.4)" stroke="#34d399" stroke-width="1.5"/>
+<text x="520" y="120" class="name">Validate + Prepare</text><text x="520" y="140" class="sub">Allowlist · 12 MB · RGB</text><text x="520" y="155" class="sub">Resize + quality heuristics</text>
+<!-- inference -->
+<rect x="500" y="210" width="200" height="100" rx="6" fill="#0f172a"/><rect x="500" y="210" width="200" height="100" rx="6" fill="rgba(6,78,59,.4)" stroke="#34d399" stroke-width="1.5"/>
+<text x="520" y="240" class="name">FathomNet Inference</text><text x="520" y="262" class="sub">Ultralytics · 640 px</text><text x="520" y="280" class="sub">Real boxes + confidence</text><text x="520" y="297" class="tiny">No synthetic detections</text>
+<!-- postprocess -->
+<rect x="500" y="360" width="200" height="95" rx="6" fill="#0f172a"/><rect x="500" y="360" width="200" height="95" rx="6" fill="rgba(6,78,59,.4)" stroke="#34d399" stroke-width="1.5"/>
+<text x="520" y="390" class="name">Goal-directed Filter</text><text x="520" y="412" class="sub">trash → waste</text><text x="520" y="430" class="sub">all other labels → context</text><text x="520" y="447" class="tiny">Counts + locations + exports</text>
+<!-- model -->
+<rect x="765" y="55" width="200" height="70" rx="6" fill="#0f172a"/><rect x="765" y="55" width="200" height="70" rx="6" fill="rgba(30,41,59,.5)" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="785" y="85" class="name">Model Checkpoint</text><text x="785" y="105" class="sub">FathomNet · YOLOv8x</text><text x="785" y="119" class="tiny">CC BY 4.0 model card</text>
+<!-- runtime -->
+<rect x="1010" y="185" width="155" height="135" rx="6" fill="#0f172a"/><rect x="1010" y="185" width="155" height="135" rx="6" fill="rgba(120,53,15,.3)" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="1030" y="215" class="name">Runtime</text><text x="1030" y="240" class="sub">CUDA if available</text><text x="1030" y="260" class="sub">CPU fallback</text><text x="1030" y="280" class="sub">Cloud: CPU Docker</text><text x="1030" y="303" class="tiny">Device shown in UI</text>
+<!-- outputs -->
+<rect x="765" y="205" width="205" height="205" rx="6" fill="#0f172a"/><rect x="765" y="205" width="205" height="205" rx="6" fill="rgba(8,51,68,.4)" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="785" y="235" class="name">Evidence + Action</text><text x="785" y="260" class="sub">Bounding boxes</text><text x="785" y="280" class="sub">Actual confidence scores</text><text x="785" y="300" class="sub">Waste / context counts</text><text x="785" y="320" class="sub">Charts + observation</text><text x="785" y="340" class="sub">Exportable records</text><text x="785" y="370" class="tiny">Monitoring aid only</text><text x="785" y="388" class="tiny">Not water-quality certification</text>
+<!-- legend outside boundaries -->
+<text x="35" y="550" class="label">LEGEND</text>
+<line x1="35" y1="575" x2="85" y2="575" class="flow"/><text x="100" y="579" class="sub">Data / control flow</text>
+<rect x="250" y="560" width="22" height="16" fill="rgba(8,51,68,.4)" stroke="#22d3ee"/><text x="285" y="574" class="sub">Interface / outputs</text>
+<rect x="440" y="560" width="22" height="16" fill="rgba(6,78,59,.4)" stroke="#34d399"/><text x="475" y="574" class="sub">Processing</text>
+<line x1="610" y1="568" x2="665" y2="568" class="secure"/><text x="680" y="574" class="sub">Validation failure returned to UI</text>
+<text x="35" y="620" class="tiny">Privacy: images are processed in memory; no external multimodal API is required. Human review remains an explicit downstream action.</text>
+</svg>
+</div>
+<div class="cards">
+<div class="card"><h3><span class="dot cyan"></span>Intelligent agent</h3><ul><li>Goal: identify visible marine waste</li><li>Sensor: uploaded image bytes</li><li>Actuators: annotations, counts, charts, exports</li><li>Learning-based visual perception agent</li></ul></div>
+<div class="card"><h3><span class="dot green"></span>Decision strategy</h3><ul><li>Deterministic workflow, not pathfinding</li><li>Confidence and class-based filtering</li><li>GPU failure → retry on CPU</li><li>No detection ≠ clean environment</li></ul></div>
+<div class="card"><h3><span class="dot rose"></span>Safety boundaries</h3><ul><li>Format and size validation</li><li>Broad trash label preserved</li><li>No material or chemical claims</li><li>Human verification required</li></ul></div>
+</div>
+<h2 class="section-title">State-space representation</h2>
+<p class="note">Each transition occurs after its named operation succeeds. Validation or inference failures return a controlled error state; A* / pathfinding is not relevant to this object-detection workflow.</p>
+<div class="diagram">
+<svg viewBox="0 0 1200 230" role="img" aria-label="AQUALENS state space">
+<defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker></defs>
+<rect width="1200" height="230" fill="#020617"/><rect width="1200" height="230" fill="url(#grid)"/>
+<g stroke="#22d3ee" fill="none" marker-end="url(#a2)"><path d="M130 90H155"/><path d="M275 90H300"/><path d="M420 90H445"/><path d="M565 90H590"/><path d="M710 90H735"/><path d="M855 90H880"/><path d="M1000 90H1025"/></g>
+<g fill="#0f172a" stroke="#22d3ee"><rect x="20" y="55" width="110" height="70" rx="7"/><rect x="155" y="55" width="120" height="70" rx="7"/><rect x="300" y="55" width="120" height="70" rx="7"/><rect x="445" y="55" width="120" height="70" rx="7"/><rect x="590" y="55" width="120" height="70" rx="7"/><rect x="735" y="55" width="120" height="70" rx="7"/><rect x="880" y="55" width="120" height="70" rx="7"/><rect x="1025" y="55" width="140" height="70" rx="7"/></g>
+<g class="sub" text-anchor="middle"><text x="75" y="85">Waiting for</text><text x="75" y="102">image</text><text x="215" y="85">Image</text><text x="215" y="102">uploaded</text><text x="360" y="85">Image</text><text x="360" y="102">validated</text><text x="505" y="85">Image</text><text x="505" y="102">preprocessed</text><text x="650" y="85">Inference</text><text x="650" y="102">completed</text><text x="795" y="78">Waste detected</text><text x="795" y="96">OR no waste</text><text x="795" y="112">detected</text><text x="940" y="85">Results</text><text x="940" y="102">analysed</text><text x="1095" y="85">Report</text><text x="1095" y="102">generated</text></g>
+<g class="tiny" text-anchor="middle"><text x="75" y="160">S0</text><text x="215" y="160">S1</text><text x="360" y="160">S2</text><text x="505" y="160">S3</text><text x="650" y="160">S4</text><text x="795" y="160">S5a / S5b</text><text x="940" y="160">S6</text><text x="1095" y="160">S7</text></g>
+<text x="30" y="205" class="tiny">Decision at S5: count only exact trash detections; retain other classes as non-waste context. Both branches continue to analysis and export.</text>
+</svg>
+</div>
+<footer>AQUALENS · AI Marine Waste Detection and Monitoring System · Architecture and state-space reference</footer>
+</body></html>

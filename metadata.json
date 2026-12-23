@@ -1,0 +1,5 @@
+{
+  "name": "AQUALENS",
+  "description": "AI marine waste detection and monitoring prototype that converts FathomNet object detections into inspectable annotations, counts, analytics, bounded observations, and exports.",
+  "requestFramePermissions": []
+}

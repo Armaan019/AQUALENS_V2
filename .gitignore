@@ -1,0 +1,43 @@
+# Local Python environments and tools
+.venv/
+.venv-cloud/
+tools/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Downloaded model weights (download_model.py retrieves and verifies them)
+models/*.pt
+!models/README.md
+
+# Generated outputs and backups
+outputs/*
+!outputs/.gitkeep
+DEMO_BACKUP/
+*.zip
+.DS_Store
+
+# Local server/process files
+evidence/streamlit_server.*
+evidence/streamlit_index.html
+evidence/review_contact_sheet.html
+
+# Duplicate download artifacts
+evidence/downloads/
+
+# Raw research/source caches (scripts and documentation link to official sources)
+docs/sources/
+assets/eda/taco/samples/
+assets/eda/taco/representative_samples.html
+assets/eda/taco/representative_samples.png
+
+# Generated/TACO evaluation images have per-image licences; regenerate locally
+assets/evaluation/*.png
+assets/evaluation/*.jpg
+evidence/annotated/

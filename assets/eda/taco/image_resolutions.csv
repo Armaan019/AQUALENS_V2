@@ -1,0 +1,1501 @@
+image_id,file_name,width,height,megapixels,annotation_count,license,flickr_url
+0,batch_1/000006.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978196618.jpg
+1,batch_1/000008.jpg,1537,2049,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803331152.jpg
+2,batch_1/000010.jpg,1537,2049,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888872753.jpg
+3,batch_1/000019.jpg,2049,1537,3.14931,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803331492.jpg
+4,batch_1/000026.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978199868.jpg
+5,batch_1/000047.jpg,2049,1537,3.14931,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978200068.jpg
+6,batch_1/000055.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803332212.jpg
+7,batch_1/000001.jpg,2049,1537,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978202498.jpg
+8,batch_1/000005.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803335992.jpg
+9,batch_1/000007.jpg,1537,2049,3.14931,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855505601.jpg
+10,batch_1/000012.jpg,1537,2049,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888877173.jpg
+11,batch_1/000014.jpg,1537,2049,3.14931,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066066634.jpg
+12,batch_1/000048.jpg,2049,1537,3.14931,10,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803337262.jpg
+13,batch_1/000053.jpg,1537,2049,3.14931,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066067064.jpg
+14,batch_1/000056.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803337932.jpg
+15,batch_1/000058.jpg,1537,2049,3.14931,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939252345.jpg
+16,batch_1/000060.jpg,1537,2049,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978204438.jpg
+17,batch_1/000003.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803339122.jpg
+18,batch_1/000011.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888879023.jpg
+19,batch_1/000032.jpg,1537,2049,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911398817.jpg
+20,batch_1/000040.jpg,2049,1537,3.14931,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855508601.jpg
+21,batch_1/000043.jpg,2049,1537,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855508711.jpg
+22,batch_1/000049.jpg,1537,2049,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066069044.jpg
+23,batch_1/000054.jpg,1537,2049,3.14931,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803340592.jpg
+24,batch_1/000061.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855509081.jpg
+25,batch_1/000021.jpg,2049,1537,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939254645.jpg
+26,batch_1/000022.jpg,2049,1537,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939254875.jpg
+27,batch_1/000023.jpg,1537,2049,3.14931,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978206458.jpg
+28,batch_1/000024.jpg,1537,2049,3.14931,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939255385.jpg
+29,batch_1/000027.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978206868.jpg
+30,batch_1/000028.jpg,1537,2049,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888883943.jpg
+31,batch_1/000030.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803342522.jpg
+32,batch_1/000031.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939256375.jpg
+33,batch_1/000042.jpg,2049,1537,3.14931,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888885363.jpg
+34,batch_1/000050.jpg,1537,2049,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939256875.jpg
+35,batch_1/000059.jpg,1537,2049,3.14931,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911402747.jpg
+36,batch_1/000000.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066071374.jpg
+37,batch_1/000013.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978209058.jpg
+38,batch_1/000015.jpg,1537,2049,3.14931,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855510791.jpg
+39,batch_1/000016.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855510951.jpg
+40,batch_1/000017.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066072084.jpg
+41,batch_1/000025.jpg,1537,2049,3.14931,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888889263.jpg
+42,batch_1/000029.jpg,1537,2049,3.14931,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911404057.jpg
+43,batch_1/000035.jpg,1537,2049,3.14931,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939259475.jpg
+44,batch_1/000037.jpg,2049,1537,3.14931,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911404467.jpg
+45,batch_1/000045.jpg,2049,1537,3.14931,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911404617.jpg
+46,batch_1/000038.jpg,2049,1537,3.14931,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855512471.jpg
+47,batch_1/000065.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888891223.jpg
+48,batch_1/000066.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066073914.jpg
+49,batch_1/000067.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911405727.jpg
+50,batch_1/000068.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888893613.jpg
+51,batch_1/000069.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939263035.jpg
+52,batch_1/000070.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978213438.jpg
+53,batch_1/000071.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939264125.jpg
+54,batch_1/000072.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066077624.jpg
+55,batch_1/000073.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939264945.jpg
+56,batch_1/000074.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978214998.jpg
+57,batch_1/000076.JPG,2448,3264,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855518531.jpg
+58,batch_1/000078.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911411497.jpg
+59,batch_1/000079.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803352692.jpg
+60,batch_1/000081.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978216968.jpg
+61,batch_1/000082.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888903473.jpg
+62,batch_1/000083.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978218448.jpg
+63,batch_1/000084.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888905013.jpg
+64,batch_1/000085.JPG,2448,3264,7.99027,9,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066083354.jpg
+65,batch_1/000086.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855526201.jpg
+66,batch_1/000087.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803356972.jpg
+67,batch_1/000088.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855527831.jpg
+68,batch_1/000090.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939272735.jpg
+69,batch_1/000091.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911419327.jpg
+70,batch_1/000092.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888908063.jpg
+71,batch_1/000093.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066085544.jpg
+72,batch_1/000094.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978225078.jpg
+73,batch_1/000095.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939275485.jpg
+74,batch_1/000096.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888909063.jpg
+75,batch_1/000062.JPG,2448,3264,7.99027,13,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888909583.jpg
+76,batch_1/000098.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911423797.jpg
+77,batch_1/000099.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978227058.jpg
+78,batch_1/000064.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888911413.jpg
+79,batch_1/000100.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803365772.jpg
+80,batch_1/000101.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978228348.jpg
+81,batch_1/000102.JPG,2448,3264,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803367282.jpg
+82,batch_1/000104.JPG,3264,2448,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855536111.jpg
+83,batch_1/000105.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939279105.jpg
+84,batch_1/000106.JPG,2448,3264,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888914233.jpg
+85,batch_1/000107.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066092764.jpg
+86,batch_1/000108.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939281115.jpg
+87,batch_1/000110.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066094324.jpg
+88,batch_1/000111.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978232418.jpg
+89,batch_1/000115.JPG,3264,2448,7.99027,12,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855540001.jpg
+90,batch_1/000117.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888917783.jpg
+91,batch_1/000118.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978233378.jpg
+92,batch_1/000119.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803374112.jpg
+93,batch_1/000120.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911436277.jpg
+94,batch_1/000121.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855542611.jpg
+95,batch_1/000122.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939286705.jpg
+96,batch_1/000004.jpg,1241,751,0.93199,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978235498.jpg
+97,batch_1/000124.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066101104.jpg
+98,batch_1/000127.JPG,2448,3264,7.99027,10,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066101834.jpg
+99,batch_1/000128.JPG,2448,3264,7.99027,13,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40888924973.jpg
+100,batch_1/000129.JPG,2448,3264,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803377832.jpg
+101,batch_10/000000.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48701317622.jpg
+102,batch_10/000001.jpg,4000,1824,7.296,13,CC,https://img.tacodataset.org/img/48700809463.jpg
+103,batch_10/000002.jpg,4000,1824,7.296,6,CC,https://img.tacodataset.org/img/48701146481.jpg
+104,batch_10/000003.jpg,4000,1824,7.296,14,CC,https://img.tacodataset.org/img/48701316277.jpg
+105,batch_10/000004.jpg,1824,4000,7.296,11,CC,https://img.tacodataset.org/img/48701316142.jpg
+106,batch_10/000005.jpg,1824,4000,7.296,9,CC,https://img.tacodataset.org/img/48701315677.jpg
+107,batch_10/000006.jpg,1824,4000,7.296,4,CC,https://img.tacodataset.org/img/48701315167.jpg
+108,batch_10/000007.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48700806873.jpg
+109,batch_10/000008.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48700806358.jpg
+110,batch_10/000009.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48700805793.jpg
+111,batch_10/000010.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48701142526.jpg
+112,batch_10/000011.jpg,4000,1824,7.296,14,CC,https://img.tacodataset.org/img/48694150056.jpg
+113,batch_10/000012.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48693809453.jpg
+114,batch_10/000013.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48694323672.jpg
+115,batch_10/000014.jpg,4000,1824,7.296,3,CC,https://img.tacodataset.org/img/48694149021.jpg
+116,batch_10/000015.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48694148816.jpg
+117,batch_10/000016.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48693808013.jpg
+118,batch_10/000017.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48694322082.jpg
+119,batch_10/000018.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48693807503.jpg
+120,batch_10/000019.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694147321.jpg
+121,batch_10/000020.jpg,1824,4000,7.296,11,CC,https://img.tacodataset.org/img/48694320987.jpg
+122,batch_10/000021.jpg,4000,1824,7.296,7,CC,https://img.tacodataset.org/img/48694320812.jpg
+123,batch_10/000022.jpg,1824,4000,7.296,4,CC,https://img.tacodataset.org/img/48694146551.jpg
+124,batch_10/000023.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48693805828.jpg
+125,batch_10/000024.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694145881.jpg
+126,batch_10/000025.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694320037.jpg
+127,batch_10/000026.jpg,4000,1824,7.296,3,CC,https://img.tacodataset.org/img/48694144626.jpg
+128,batch_10/000027.jpg,1824,4000,7.296,4,CC,https://img.tacodataset.org/img/48694318172.jpg
+129,batch_10/000028.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694143796.jpg
+130,batch_10/000029.jpg,1824,4000,7.296,4,CC,https://img.tacodataset.org/img/48693803663.jpg
+131,batch_10/000030.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694143141.jpg
+132,batch_10/000031.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48694143076.jpg
+133,batch_10/000032.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48693802483.jpg
+134,batch_10/000033.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48694142306.jpg
+135,batch_10/000034.jpg,1824,4000,7.296,21,CC,https://img.tacodataset.org/img/48693802113.jpg
+136,batch_10/000035.jpg,1824,4000,7.296,17,CC,https://img.tacodataset.org/img/48693801613.jpg
+137,batch_10/000036.jpg,1824,4000,7.296,15,CC,https://img.tacodataset.org/img/48694141426.jpg
+138,batch_10/000037.jpg,4000,1824,7.296,5,CC,https://img.tacodataset.org/img/48694315592.jpg
+139,batch_10/000038.jpg,1824,4000,7.296,4,CC,https://img.tacodataset.org/img/48694140996.jpg
+140,batch_10/000039.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48693800678.jpg
+141,batch_10/000040.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48694128116.jpg
+142,batch_10/000041.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48694127886.jpg
+143,batch_10/000042.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48693787953.jpg
+144,batch_10/000043.jpg,1824,4000,7.296,7,CC,https://img.tacodataset.org/img/48693787693.jpg
+145,batch_10/000044.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48693787208.jpg
+146,batch_10/000045.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694301132.jpg
+147,batch_10/000046.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694126861.jpg
+148,batch_10/000047.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48694300517.jpg
+149,batch_10/000048.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48693786348.jpg
+150,batch_10/000049.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48693785608.jpg
+151,batch_10/000050.jpg,4000,1824,7.296,10,CC,https://img.tacodataset.org/img/48694125106.jpg
+152,batch_10/000051.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48693785163.jpg
+153,batch_10/000052.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48694124921.jpg
+154,batch_10/000053.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48694298392.jpg
+155,batch_10/000054.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48694123876.jpg
+156,batch_10/000055.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48693783818.jpg
+157,batch_10/000056.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48693783338.jpg
+158,batch_10/000057.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48693783218.jpg
+159,batch_10/000058.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694122896.jpg
+160,batch_10/000059.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48694122111.jpg
+161,batch_10/000060.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694295637.jpg
+162,batch_10/000061.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48693781338.jpg
+163,batch_10/000062.jpg,4000,1824,7.296,3,CC,https://img.tacodataset.org/img/48694295157.jpg
+164,batch_10/000063.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48694120661.jpg
+165,batch_10/000064.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48694294102.jpg
+166,batch_10/000065.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48693779858.jpg
+167,batch_10/000066.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48693779363.jpg
+168,batch_10/000067.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48694293422.jpg
+169,batch_10/000068.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694118781.jpg
+170,batch_10/000069.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48694118586.jpg
+171,batch_10/000070.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48693778298.jpg
+172,batch_10/000071.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48694118056.jpg
+173,batch_10/000072.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48693777473.jpg
+174,batch_10/000073.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48693777438.jpg
+175,batch_10/000074.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48693776523.jpg
+176,batch_10/000075.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48694110611.jpg
+177,batch_10/000076.jpg,1824,4000,7.296,4,CC,https://img.tacodataset.org/img/48693770173.jpg
+178,batch_10/000077.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48693769563.jpg
+179,batch_10/000078.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694282832.jpg
+180,batch_10/000079.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48694282617.jpg
+181,batch_10/000080.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48693768413.jpg
+182,batch_10/000081.jpg,4000,1824,7.296,4,CC,https://img.tacodataset.org/img/48694282352.jpg
+183,batch_10/000082.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48694282192.jpg
+184,batch_10/000083.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48694108186.jpg
+185,batch_10/000084.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48693767773.jpg
+186,batch_10/000085.jpg,1824,4000,7.296,9,CC,https://img.tacodataset.org/img/48694281772.jpg
+187,batch_10/000086.jpg,1824,4000,7.296,7,CC,https://img.tacodataset.org/img/48694281572.jpg
+188,batch_10/000087.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48694107641.jpg
+189,batch_10/000088.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48694107146.jpg
+190,batch_10/000089.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48694107166.jpg
+191,batch_10/000090.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48693736813.jpg
+192,batch_10/000091.jpg,4000,1824,7.296,4,CC,https://img.tacodataset.org/img/48693736598.jpg
+193,batch_10/000092.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48694076896.jpg
+194,batch_10/000093.jpg,4000,1824,7.296,14,CC,https://img.tacodataset.org/img/48693735933.jpg
+195,batch_10/000094.jpg,1824,4000,7.296,6,CC,https://img.tacodataset.org/img/48693735823.jpg
+196,batch_10/000095.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48693734608.jpg
+197,batch_10/000096.jpg,3000,4000,12.0,6,CC,https://img.tacodataset.org/img/48694074286.jpg
+198,batch_10/000097.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48693698863.jpg
+199,batch_10/000098.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48694212912.jpg
+200,batch_10/000099.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694212917.jpg
+201,batch_11/000000.jpg,4000,1824,7.296,3,CC,https://img.tacodataset.org/img/48694212567.jpg
+202,batch_11/000001.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48693698123.jpg
+203,batch_11/000002.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48694211877.jpg
+204,batch_11/000003.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48694037636.jpg
+205,batch_11/000004.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48693697238.jpg
+206,batch_11/000005.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48694037361.jpg
+207,batch_11/000006.jpg,1824,4000,7.296,4,CC,https://img.tacodataset.org/img/48694037276.jpg
+208,batch_11/000007.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48693696873.jpg
+209,batch_11/000008.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48694211097.jpg
+210,batch_11/000009.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48694211022.jpg
+211,batch_11/000010.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48693696308.jpg
+212,batch_11/000011.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48694210407.jpg
+213,batch_11/000012.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48693696003.jpg
+214,batch_11/000013.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48693695908.jpg
+215,batch_11/000014.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48694209992.jpg
+216,batch_11/000015.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48694035426.jpg
+217,batch_11/000016.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48694035346.jpg
+218,batch_11/000017.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48693694888.jpg
+219,batch_11/000018.jpg,4000,1824,7.296,7,CC,https://img.tacodataset.org/img/48694208702.jpg
+220,batch_11/000019.jpg,6000,4000,24.0,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1048/vPr8VJAbWN8OVFJ7Rrs5t3HElq0tbuhriPVQkpew.jpeg
+221,batch_11/000020.jpg,6000,4000,24.0,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1048/inJhP5jjdwkAtS06WVSuRLF0GdWb3AVxclUa2QqM.jpeg
+222,batch_11/000021.jpg,6000,4000,24.0,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1048/YjUri6Yy6qV6JQuy7FSg4qJGfvjDBtYz6Ld0W1s6.jpeg
+223,batch_11/000022.jpg,6000,4000,24.0,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1048/tihZflr2KFQ13YENqImY9fhjXuTnQeSp1eAN8DSs.jpeg
+224,batch_11/000023.jpg,6000,4000,24.0,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1048/wv2JOQm3Hp3M5NUDkjedyIga4MZRhXJGbTq9c5sZ.jpeg
+225,batch_11/000024.jpg,6000,4000,24.0,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1048/h6qrJSBfdmfvWN6mWuDLgMmXu4yzBTgZc650qtNw.jpeg
+226,batch_11/000025.jpg,6000,4000,24.0,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1048/Uirpb6RGHwv2z7T94NkzoDJHbf4BcoeCkBXVHNLq.jpeg
+227,batch_11/000026.jpg,6000,4000,24.0,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1048/NGJChI8EE2bifY13rXYHC8OVoIZ6PpdVpZvNRYBq.jpeg
+228,batch_11/000027.jpg,2322,4128,9.58522,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/21/1GBHfSnyPLDUNbHmu6qwZrNmnyuIleHn75PRddz5.jpeg
+229,batch_11/000028.jpg,2322,4128,9.58522,11,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/06/16/vXcPh4gtkCHObNszSnsFlyf1gqpHnnIk1yhRxtA3.jpeg
+230,batch_11/000029.jpg,2322,4128,9.58522,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/25/Z2uuIQ0z0b5UWEWEJDxAuKxlovLZIkZZAfmJrGPs.jpeg
+231,batch_11/000030.jpg,2322,4128,9.58522,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/25/B18ir7xqzn5oHTMBEdm5CghRaJLfYBbINKTWlExg.jpeg
+232,batch_11/000031.jpg,2322,4128,9.58522,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/25/XUXe0STwG1ytcyIypo3x0uB1xTfyXFGy40Fi4NK4.jpeg
+233,batch_11/000032.jpg,2322,4128,9.58522,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/24/WYw6KN5IiVTjyNOTVAraYODJyplxyYaB5dGihl9W.jpeg
+234,batch_11/000033.jpg,2322,4128,9.58522,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/25/8be157EqOFjheSBvP8pgWgwBAI2KDOUPrAsbebSW.jpeg
+235,batch_11/000034.jpg,2448,3264,7.99027,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1043/GT9QQVorw1u1OkGEPJcZmM4ti3kp4hVYP8FMRB7e.jpeg
+236,batch_11/000035.jpg,3264,2448,7.99027,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1043/UQ0Qx6JWYG8EXTV0NhoAqSOGQ000VrpKhjCw9DTe.jpeg
+237,batch_11/000036.jpg,2448,3264,7.99027,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/1043/LrnhyQKzpgHndB5I5XVTWh1t20cmsDkjhOShFWfQ.jpeg
+238,batch_11/000037.jpg,4618,3463,15.99213,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/21/kuVLcQK7NTbx0Zqyka28KXql49v7BPUuK8SC3w2y.jpeg
+239,batch_11/000038.jpg,3463,4618,15.99213,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/22/oaSmkU4AVgBAsQVyo6MuGqYtgaC3VAxcMZ4btsel.jpeg
+240,batch_11/000039.jpg,3463,4618,15.99213,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/20/MVzUGznhezojEd8uAbD85VmjgVGsRLoV67gvIeLP.jpeg
+241,batch_11/000040.jpg,3463,4618,15.99213,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/20/a1T7sJr1CxthgGBQAd3iBIprS3zzoVyeaGE3Hb9i.jpeg
+242,batch_11/000041.jpg,3463,4618,15.99213,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/20/ALnICVxL90ptC3WjmPPdBeYUCnhwhixbcLadLx4P.jpeg
+243,batch_11/000042.jpg,3463,4618,15.99213,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/20/kGwvtAk6zsMqiXw8Y1QlZX7F9nemjVZqzaF5Kw4z.jpeg
+244,batch_11/000043.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/21/oIh01CKvlYrPrwiMtq7jTXnKFsD4NvaKdi0YUmT2.jpeg
+245,batch_11/000044.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/21/hRO6WHRuEMELQzlhzLeZImTlpC1QUqLvSZhxmpkc.jpeg
+246,batch_11/000045.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/21/pc0xezfNnlYkVQZHIPS0PON4TW8cOynqoj1vl34k.jpeg
+247,batch_11/000046.jpg,3456,4608,15.92525,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/15/U6ozxGi9P6rziGr9wXJ4m0IeWbCsNlfNGYa6g1hq.jpeg
+248,batch_11/000047.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/82KEoSsnK771HDACsz58KrO4EltCFMaXOcVfVGeY.jpeg
+249,batch_11/000048.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/d5i1aibOuHTAsrPTMsOYCZrcHcIlyN62LijHu6a0.jpeg
+250,batch_11/000049.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/PzlrTebHNPx19EjM1PA0NHBTCs6G7VGFIglC9I60.jpeg
+251,batch_11/000050.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/wUFrtA2y7i4hrQEPXw3NzZbjAQY7Qo3InOStFDXS.jpeg
+252,batch_11/000051.jpg,4032,3024,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/6ZWcDjoJlERGlEZRsa79mFTBFuLuynNmO35xdHtX.jpeg
+253,batch_11/000052.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/EUcxGhJPjKvhneqM5tqmaclI0kW1WyisjfpgK2kZ.jpeg
+254,batch_11/000053.jpg,4032,3024,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/PGIfCEn9zpZbmmYq9Awjh1Dwiw6tpQSI6R5dnqKw.jpeg
+255,batch_11/000054.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/V3NevqTkiRB4w9pOhi59ZJitYxcLZZ26V4PlpVBq.jpeg
+256,batch_11/000055.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/IXw9vStOuoi6WrFp032YvqTUk9recvYVcbmWM2Vo.jpeg
+257,batch_11/000056.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/xnkOAz5AqHS3e7PJJWzsXozT20FgPeoW1BCozaO5.jpeg
+258,batch_11/000057.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/59a69GUHchhnMsji1qUw0Wo07oZxxYluvu3pobCe.jpeg
+259,batch_11/000058.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/3Vm45FkFRpwPRqMZNSpfj2byrJLTnM1m7DrlGoEu.jpeg
+260,batch_11/000059.jpg,3024,4032,12.19277,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/Gmm4OXWXfoSJweVNbrsPNbMj9WBVAQiWzPyQ80On.jpeg
+261,batch_11/000060.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/eRWseaOmaQxv5FkPSi6vBRKhDytuRC1oYSWlzHB1.jpeg
+262,batch_11/000061.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/4uZMSYJ0UqfekLWxJIlTwdPHwVoL8qKlV1Qx6hyq.jpeg
+263,batch_11/000062.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/UrlJiDv1qEqWy2TCg9scXKzx08qYpaZ4tVPr0fjz.jpeg
+264,batch_11/000063.jpg,3024,4032,12.19277,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/eeSOjE0rnJDqIASs3SO4m7JWkBGWYwxm6pw4ohmK.jpeg
+265,batch_11/000064.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/eQE5CFBZy6CYHcvS1jXHnZi1BEq7eREy61La0SV1.jpeg
+266,batch_11/000065.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/m46QJ9HV5MEIiOnfgsH7lHq7QvVp5Ahd8wXEeMdC.jpeg
+267,batch_11/000066.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/2w606haS8OC5I1K55p64M4BRMuoagkPV92Yd8tD6.jpeg
+268,batch_11/000067.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/DPDoVKAZBXm0HjTTZ5T1rSvaBQH6VOpZXmVqH2u6.jpeg
+269,batch_11/000068.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/6jMcLZEmw1SpFB29sTZLRc7HGSM61L3MroiMGqOp.jpeg
+270,batch_11/000069.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/2r2u7uAZpRKOk4RPsXaXbEg9JJawGZtSTef2Gj04.jpeg
+271,batch_11/000070.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/qsVObW14EAkHdteGVorNIWcgUJT13lhYnYYLBZVC.jpeg
+272,batch_11/000071.jpg,3024,4032,12.19277,7,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/qBahtIWmqEcp41ZUGtQUPDUBgS6FBr2u71pv8SJ4.jpeg
+273,batch_11/000072.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/uMSsy0RArWEumlQWI8mbjnSsUh6d43UgAb4hk0wG.jpeg
+274,batch_11/000073.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/Fg8kGhsJtfVQznzc26wU4KliNDfhspRJmPilu1du.jpeg
+275,batch_11/000074.jpg,4032,3024,12.19277,9,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/LVJS2zKVBN3hM4RKnAJfvtyEpi9Raal6YNTiZPbc.jpeg
+276,batch_11/000075.jpg,3024,4032,12.19277,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/XC4teyYg9zr5jq505ivm8Z9JmIZp5zLoYOe9ePtW.jpeg
+277,batch_11/000076.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/p8nQudgTH5RWCp8sMlaTsWhAlegTTzuQBT1dSUTJ.jpeg
+278,batch_11/000077.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/fPYnPByKPbKhJ0B2ytDQTICazCrRq35Qxkiejvje.jpeg
+279,batch_11/000078.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/UdCiFUdOQTSXNiL8bAHRKie0eDbO5AWnuU3GoxVi.jpeg
+280,batch_11/000079.jpg,4032,3024,12.19277,9,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/L0zYSVPU59wUM3KamHCfDYyYDIkIFk8MlZorPnzm.jpeg
+281,batch_11/000080.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/K5aE0f67u9cHKjLUPG3mg7Dys5BMM4yMluF3Bzt2.jpeg
+282,batch_11/000081.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/3bo67pwhfOm9Z4IGxqwKClmJ9Gu9P0go4Wk8F4Zx.jpeg
+283,batch_11/000082.jpg,3024,4032,12.19277,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/qKG06FctbZtaBKTlCMp56mDDJFKTCBWS2peefWGx.jpeg
+284,batch_11/000083.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/1vqwD4PdbEFR2eZPF6We54k3jpvviU3r28VfCvsC.jpeg
+285,batch_11/000084.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/Ucab2QufozqOMLmyUebCOxSLd7okOACJVEiBaxM3.jpeg
+286,batch_11/000085.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/19/sOIB6pgQg47J2MH1rRtDDPkjEXKfgMyaPF9Pbizb.jpeg
+287,batch_11/000086.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/19/IjdS6QlmUds9lvdwOxsFkkHyWequ9GTTS0dqRFvU.jpeg
+288,batch_11/000087.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/19/K8PTb07EqHgO5uhNtgrttOHmwWcFwBs2nE7neFT1.jpeg
+289,batch_11/000088.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/06/08/JSot3Qr9oiDoZ1BrU86sS0poRX9bdr56SHYeaj1S.jpeg
+290,batch_11/000089.jpg,2448,3264,7.99027,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/23/Pz3TDhMOdYuaQ9BtBjPZ2NaPbT74vlEerooKUg6L.jpeg
+291,batch_11/000090.jpg,3264,2448,7.99027,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/23/B9tCqeVD5IoBNUgQeZttm8GtVOUae5ve6SUlCMjw.jpeg
+292,batch_11/000091.jpg,2448,3264,7.99027,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/28/JKgs4pofWaiAwhhoIcGpQ5tOard7jT7ZyHpirncX.jpeg
+293,batch_11/000092.jpg,3264,2448,7.99027,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/09/v6V23VNwEsZuefipNnRqPAdUD9neBRg3rELh7BNy.jpeg
+294,batch_11/000093.jpg,3264,2448,7.99027,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/10/LqLVIdEYfj02gsoT3qzlloyTmHJG5I0fVBD8MqfW.jpeg
+295,batch_11/000094.jpg,2988,5312,15.87226,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/09/RpiPgVm4PukVyfLcpLegcgsHiVzyTYxYqUdOoord.jpeg
+296,batch_11/000095.jpg,2988,5312,15.87226,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/BJDDNwumFrPp7fI43zddmdEzSHlM7rNafD00Wx2Z.jpeg
+297,batch_11/000096.jpg,2988,5312,15.87226,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/mCew0F6gRCgyUi8aMrwC36dStu7shs1VHzLSjADa.jpeg
+298,batch_11/000097.jpg,2988,5312,15.87226,12,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/gSJgFaSq7Hxr1WJNdGEfIu4rXJZg8VtQ3l3BHYVo.jpeg
+299,batch_11/000098.jpg,2988,5312,15.87226,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/29/X5iqnF75houl1jkowxbPPLYgtVq2pEiMHoJNqVx8.jpeg
+300,batch_11/000099.jpg,2988,5312,15.87226,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/01/y5A3l6LUzhWEkRac2NfxIYAlhFnA8HSzDl8nyqsZ.jpeg
+301,batch_12/000000.jpg,2988,5312,15.87226,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/01/19xW2ANwxreden1kJRAKfMylXXwt92qz5w0yfGHJ.jpeg
+302,batch_12/000001.jpg,2988,5312,15.87226,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/01/85utmMwdaTXGtzlZO7E6q8VsGlkHnS7cQDsxw7BO.jpeg
+303,batch_12/000002.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/08/H0rDlZORf5o776eP5nXGquFfNwwakAqkeFF0JQzz.jpeg
+304,batch_12/000003.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/07/PgdjCbWyH2fCALoatEDAU9InfAjilf1r6OUuIvZ4.jpeg
+305,batch_12/000004.jpg,4160,2340,9.7344,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/25/k9LpyfVAzuRMxBcZoEwP36TI160wQmYN6PHxJeYB.jpeg
+306,batch_12/000005.jpg,4160,2340,9.7344,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/25/SxQ9Xd9IpAqTOKGYHxKlybBHGSiBtOC4DBch4Iyq.jpeg
+307,batch_12/000006.jpg,1836,3264,5.9927,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/15/WeR57O08C2dzS1DeGVLbeNX7ORfAl804PTpMit3V.jpeg
+308,batch_12/000007.jpg,2988,5312,15.87226,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/07/4fSLrci9rMIMQsKQ0Y2m9Yi6Zwo3S6cETvWjHRTS.jpeg
+309,batch_12/000008.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/08/jC7mIEj0Q1TEXNHCXJahUqhIEqPjGwBpTmN5BsRK.jpeg
+310,batch_12/000009.jpg,2988,5312,15.87226,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/04/euCOy4nT3f8pHgd81Zq96X7HjV3OS4OeOAKOh2po.jpeg
+311,batch_12/000010.jpg,2988,5312,15.87226,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/08/UC84o9pUSRAbX0zHFozppxjWHGBGLmnC0ppwq15p.jpeg
+312,batch_12/000011.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/08/3uogFtqnko7B5sxm8LZPo5ArcFNiA4bET93XX4Xr.jpeg
+313,batch_12/000012.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/08/vQjykKRIF1U4SCZJsQVCDS1DqNHIUTFCfO5yXADu.jpeg
+314,batch_12/000013.jpg,5312,2988,15.87226,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/09/pmq4LPMp24sIDgDtHsT35ZBakjZSh7azbhePhuO6.jpeg
+315,batch_12/000014.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/08/qv6BIDMIlyAKJnVXmiiwJQfmf2u3aVefVghC2TFD.jpeg
+316,batch_12/000015.jpg,4160,2340,9.7344,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/20/ZHQK7hm1klJLLQC8tCeKyh5SosITbBSL3SmMUpNI.jpeg
+317,batch_12/000016.jpg,4160,2340,9.7344,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/20/XD17hCyajVsF3uY01lkOjEjN5NDUQwphfFRFjgFg.jpeg
+318,batch_12/000017.jpg,2988,5312,15.87226,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/13/AwBcH3CXWDNcny1OU3tR7g2U1TwzAKn5TKO2S9vV.jpeg
+319,batch_12/000018.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/13/656GdKw6pywKLWJTHhC7Jlk72f5ZH55u49M94NDA.jpeg
+320,batch_12/000019.jpg,2988,5312,15.87226,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/13/2a7oNJ0IArrvS3z2jub7DaQbsixIhlo32XyRBJEH.jpeg
+321,batch_12/000020.jpg,2988,5312,15.87226,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/13/tE8Y6TJBNW7OuEoNstPR1ZNlDj4xK63rgi1MgkXG.jpeg
+322,batch_12/000021.jpg,2988,5312,15.87226,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/13/HaX47duJnZvcoxBqjkK7p3U3sqFcgMGeaWpribLv.jpeg
+323,batch_12/000022.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/12/2FGeAccLObeBVMy8AD0AwyqTDDpWrQlC1ClZ0loI.jpeg
+324,batch_12/000023.jpg,2988,5312,15.87226,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/13/JslvpcPtajXykA3fz6hs5592F2oqRyZ9cpLYeoas.jpeg
+325,batch_12/000024.jpg,2988,5312,15.87226,25,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/23/hP8fbpx37BS7Rq2fbbMhh0rh0dw4ysgAoHH2iY4l.jpeg
+326,batch_12/000025.jpg,2988,5312,15.87226,27,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/12/rGZHAdRXBfAy6jCdwJZ2LPsJwjUIHssH273SFRxx.jpeg
+327,batch_12/000026.jpg,2988,5312,15.87226,24,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/OmJVEVcLCAfZLmik9u9owVIiBk6K7NcSi9JfRu32.jpeg
+328,batch_12/000027.jpg,2988,5312,15.87226,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/xIoefnESRB3yMcvsR0xVVAldDIDTjj1zPeOuQkrq.jpeg
+329,batch_12/000028.jpg,2988,5312,15.87226,10,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/mGgNmXxkpfiZUYUtuA3EkhMewakNj85228O07VFx.jpeg
+330,batch_12/000029.jpg,2988,5312,15.87226,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/OLA65kyUBC5xdP4ziWzeJVztuBXUtEdEYMRa7aFe.jpeg
+331,batch_12/000030.jpg,2988,5312,15.87226,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/Hs8TJQWwjyxK89YHkJlFxlSoGPzT57hWCSrEcQkh.jpeg
+332,batch_12/000031.jpg,2988,5312,15.87226,10,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/z3BZQDaxa4QcGYZKeXDpVEEOaIyFk7qdNUNRYwaq.jpeg
+333,batch_12/000032.jpg,2988,5312,15.87226,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/ADRsOsOkdmMi0KQ4g9aALvcefETlR7q8xYeHIhxd.jpeg
+334,batch_12/000033.jpg,2988,5312,15.87226,7,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/OjL5cSpFqZFWDkHOi5aF1zvQ6IjIA2WcAT5qRmqD.jpeg
+335,batch_12/000034.jpg,2988,5312,15.87226,7,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/nRnpClUajk7ZbVJv1Iwg7n2gJKdhT7TiZGTisLrD.jpeg
+336,batch_12/000035.jpg,2988,5312,15.87226,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/e1OZaxt6h7NCM9XpVL7zNZfTrCQWjjfuJzOPhzHE.jpeg
+337,batch_12/000036.jpg,2448,3264,7.99027,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/06/08/q53PKDcVbwKdZok422CsSSFAH4iuoGZCWWPuiytY.jpeg
+338,batch_12/000037.jpg,3024,4032,12.19277,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/29/HwF9opkxhxS3muu65i3GDmXakvnEmlaRcLXhIkWV.jpeg
+339,batch_12/000038.jpg,3096,4128,12.78029,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/06/06/74WzNKV7vqfHYz8ZtZs3ZX07nZJGgpugELSG2Vbj.jpeg
+340,batch_12/000039.jpg,2988,5312,15.87226,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/22/ZgeMqmZ6TI7wf788sxy9EQkKQz7Ae8kCLRJB4epB.jpeg
+341,batch_12/000040.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/22/PHY9FiphcyEwLDdauPzM6xM2FkNUEuSjTuGEy0m3.jpeg
+342,batch_12/000041.jpg,2988,5312,15.87226,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/22/aMpHeYJoQUWb952N5dXy4wqUe1IZxoxu6q7i10TN.jpeg
+343,batch_12/000042.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/22/dNbaHWd8FQ6SBHczubp800k5OPKBHxwAI6P2NlaW.jpeg
+344,batch_12/000043.jpg,4160,3120,12.9792,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/19/9vVQ9Rsiq7wTtmx5aZrnFuweYoZCH1dHhIoVlqU7.jpeg
+345,batch_12/000044.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/01/GVv3AjOxiREYhmu2i58w8dCjKEk69mAAUgGj4ckN.jpeg
+346,batch_12/000045.jpg,2976,3968,11.80877,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/02/k3PIDG1N9anhyUFjfkuWpNxhcL6nyBd3BrIVcj3k.jpeg
+347,batch_12/000046.jpg,2976,3968,11.80877,9,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/02/xExRyPGbZa86ntfGsGp72i56mLe6IpqPTagRPsOv.jpeg
+348,batch_12/000047.jpg,2976,3968,11.80877,11,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/02/N5QwyGwuN1zGlA6CJlE7HMg38BCCinMO3LwO85Ws.jpeg
+349,batch_12/000048.jpg,2976,3968,11.80877,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/07/qytnwmXEuNaO4U9BLOwGZ8VwrDRkxCNL2GBPw4IX.jpeg
+350,batch_12/000049.jpg,2976,3968,11.80877,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/10/fYYiRuIqgnYR5RV0grR5i7pMQ4PNWd9otUVlMPEQ.jpeg
+351,batch_12/000050.jpg,2976,3968,11.80877,16,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/10/Rv4FcYHbQpxraogCiM52JFdfgyN4E8NpN9ZPlnDb.jpeg
+352,batch_12/000051.jpg,3968,2976,11.80877,17,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/10/Npzya8GcUmNd1r9TQpmwVDM5pMpc5vtNExg3Z8tk.jpeg
+353,batch_12/000052.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/23/aaE6kWQbs6eroVzZDXq58ErvpE4s40sIXra7whkR.jpeg
+354,batch_12/000053.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/28/zGSwGdiiq3gIybROf1HU71pBu6ry2VftipIDjzlO.jpeg
+355,batch_12/000054.jpg,2988,5312,15.87226,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/28/2VHMNU66Sw6BqRxctfRBKj0tzsbIoiN7jwlOtb4I.jpeg
+356,batch_12/000055.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/17/iWU0JEtOlZjNL0aKLli1TROER3ikPzUF7nQ9Vdq2.jpeg
+357,batch_12/000056.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/08/d2n8jXZiocxnWOvzrvp2h6uzkyeip7qp9fTCcXTc.jpeg
+358,batch_12/000057.jpg,3120,4160,12.9792,9,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/24/0bYFDmsNcRP5dyNot5XWTGv1io0Hkufq89h2GT1l.jpeg
+359,batch_12/000058.jpg,3024,4032,12.19277,7,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/02/n1xzQjbu578VmNvkv6zyAV21uxKmI3vmlC6wZv9d.jpeg
+360,batch_12/000059.jpg,3024,4032,12.19277,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/09/BMi9P4blM7zVoqNXO4qkcyv3crAyQ2SHK2dAi2fC.jpeg
+361,batch_12/000060.jpg,4560,2160,9.8496,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/01/06/VlBQgDSSDDqwDVx1DchdVhPFnT7TgA0M2Qq2WDvc.jpeg
+362,batch_12/000061.jpg,3000,4000,12.0,38,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/676/jQo4dTwJF3JHgNeKAbTIO0l0EpH8v36JHxKjoYHZ.jpeg
+363,batch_12/000062.jpg,4000,3000,12.0,37,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/676/zCsy39yWXxtL05ZYqPYICpc0ZTYjSHON7WyqwYVc.jpeg
+364,batch_12/000063.jpg,2368,4208,9.96454,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/29/9dX1YGjdYYzZ4yDahCMaigJzi5mRZrXLGRbgkFcT.jpeg
+365,batch_12/000064.jpg,2368,4208,9.96454,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/29/fGb9UmlFiTAbHvdpvguc4OxZGekzvKKlhLlnBZYb.jpeg
+366,batch_12/000065.jpg,2368,4208,9.96454,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/29/7Eg7HqKnj6nyO0fmfJSYcO8mubxRE1E7HWLaij9H.jpeg
+367,batch_12/000066.jpg,4208,2368,9.96454,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/03/vIEUtRHt4g7jbCOvIPRSAwyr7z2dZLzEF8GWranP.jpeg
+368,batch_12/000067.jpg,2368,4208,9.96454,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/05/RID8pyZawNNpGfU3C8IZ3um6CT8zvURSRNQ6E4BK.jpeg
+369,batch_12/000068.jpg,2368,4208,9.96454,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/05/5wrQyPMnIQHPksW0xTYd8fSCkvLsnjXFSoFy2L5v.jpeg
+370,batch_12/000069.jpg,2368,4208,9.96454,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/05/YlNlGZFNLqJwxlys8zSBpeToPP5ngesMfdHvnQRv.jpeg
+371,batch_12/000070.jpg,2368,4208,9.96454,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/05/7Blj4JKfqQfDhP2fHPkFfLuMDzc43GJDiFI4BanC.jpeg
+372,batch_12/000071.jpg,1512,2016,3.04819,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/09/y2jWGbOn4ByUxeoWULl6ZFpovcF6Rcn2o6y1UFmR.jpeg
+373,batch_12/000072.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/D4GB3pt5YtfRGTuHm0ivQn6s8dPasRvqGmvqeWG5.jpeg
+374,batch_12/000073.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/r9KhHeUiY820h5KMGGUxCffu5UUtylQx8H7Tjo1r.jpeg
+375,batch_12/000074.jpg,3120,4160,12.9792,9,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/HXN1anqPrZtsJYQ0in3QnyIT1xxo5FXSF9GnDl2d.jpeg
+376,batch_12/000075.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/7te90ghQYm3piH0WzQmu7CVl1wk0vt38VPFso2qR.jpeg
+377,batch_12/000076.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/6KznAc1i8oqtNsBhMt9jGaZstNw9LMjg73OV1ZIN.jpeg
+378,batch_12/000077.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/En9fAOM6gMuB2OdTQAZm1HrUlQjsfXzBEmXI2VZY.jpeg
+379,batch_12/000078.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/U6hcWs1IGpSUX3pwOJ8qFk0jBOBd88QN088SPFE6.jpeg
+380,batch_12/000079.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/JMk6XOQaECF6enF59z7cLFlhuedKzgucu0iw0kkJ.jpeg
+381,batch_12/000080.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/PL5IyeUwj7Lb58A19cO8geQkmmrCM1Or686PzgHE.jpeg
+382,batch_12/000081.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/6iBgVuScE3CPj2e7lbRLtF3lYMD7Owu3acEQ4rIL.jpeg
+383,batch_12/000082.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/52VuSAsOMDEoaqXg7XmL0DvMd5e9LQvFNPadIGIY.jpeg
+384,batch_12/000083.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/FxNDpkg7fxjNiqLziC9jKm8cPe9k6jxKAouCrGOY.jpeg
+385,batch_12/000084.jpg,4160,3120,12.9792,10,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/wC559A0lwWPmnR2ZVsRQjMauEHvZJXZ2oPdm0vxP.jpeg
+386,batch_12/000085.jpg,3120,4160,12.9792,12,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/D2Fx6kd3yko1RTpv0Hk384xX9ZAPKErWA93tE50J.jpeg
+387,batch_12/000086.jpg,3120,4160,12.9792,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/CBEnBgjspMeg5v9l5dBZ0Y274sl98VpJ0m4lRwsJ.jpeg
+388,batch_12/000087.jpg,3120,4160,12.9792,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/uFsqGDfhU6FV3x59vPvMw8q23r6XMM9EUWdCrcDa.jpeg
+389,batch_12/000088.jpg,4160,3120,12.9792,15,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/fXXHzxsbmX9fOmlFKZzRpfpttVi5U7a8kR5iXbag.jpeg
+390,batch_12/000089.jpg,3120,4160,12.9792,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/2hrcvLZ3emCIQWEYa2aewcrnNtqbxewvCcSGsAWx.jpeg
+391,batch_12/000090.jpg,4160,3120,12.9792,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/HmIJZj2waBbZvvSYzMdG2vsOFa7HpQJzbjAxLf3V.jpeg
+392,batch_12/000091.jpg,4160,3120,12.9792,11,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/aGXXzjyftt4NvstKtiwaLneyz6qpZHMHfVlTgrz8.jpeg
+393,batch_12/000092.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/6ksIMMkTiSVQjRadN67Bbx83UKYxZsKRjsxESX3W.jpeg
+394,batch_12/000093.jpg,4160,3120,12.9792,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/KEH02hdjJnGRgBkM12GkUwgDr4QE1m29hLAL178V.jpeg
+395,batch_12/000094.jpg,3120,4160,12.9792,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/yPrzUi7fDe7YqBuzo4Xm7I2OajULEKn6rAuC5mXX.jpeg
+396,batch_12/000095.jpg,2368,4208,9.96454,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/11/oMvET3UCVTa2BxiMbWZgyxmyWjB7SXHLP5h2lu0B.jpeg
+397,batch_12/000096.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/21/sDup0ZtDT6PDPNHhAelQhtuDzKJol0QtTnBqOEvZ.jpeg
+398,batch_12/000097.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/21/qryRr6udL4uWMJqJBlrG6AA1dDFpZxKAgCaVCG3B.jpeg
+399,batch_12/000098.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/29/D9Y4QPI6NghHxY25QeUk04RUcBFBRlUBOpelgkvT.jpeg
+400,batch_12/000099.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/29/YhwSJdcxe5elGebYGTHqNbUpnI17yIwwI60rOxKj.jpeg
+401,batch_13/000000.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/29/bKF4HAgMj57VGl5pSdfSDpjUcecITuCxHR0JfFaG.jpeg
+402,batch_13/000001.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/29/YENP6VayPWnqCWheaPMBnst9l8IbVwn5zrN72p5e.jpeg
+403,batch_13/000002.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/29/1owfFd9SI59M7gGBQKS1Q0jfnQfw2AM9Xk1tEHdG.jpeg
+404,batch_13/000003.jpg,3120,4160,12.9792,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/05/pwz2wRyRDmdNarGLn1FBvKYcnMZnZhUE4pqKtH3k.jpeg
+405,batch_13/000004.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/22/LJ2FxsFQAcscJuTfQ7vZWe34JQXXwl1oISuUu0TK.jpeg
+406,batch_13/000005.jpg,3120,4160,12.9792,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/22/kHdEVoM91KqjKDPft0FIKFqq7KtELEpV2aAnuUEe.jpeg
+407,batch_13/000006.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/21/gRNdhXKzXFWhvx6co6PRLOhNPK0p5NYIBVQbgfwO.jpeg
+408,batch_13/000007.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/20/Jp0AL3CzT4wSM8T2nv5DvvKwLofOEYE6fN35rNcw.jpeg
+409,batch_13/000008.jpg,4160,3120,12.9792,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/20/dRFSjMiVKv6YSR7QOHBY61qRnZXIjQsJ4pFdCnN0.jpeg
+410,batch_13/000009.jpg,4160,3120,12.9792,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/20/YFRKXRSxf386q0O31VwnvJyy5G27CBwPIuWNqOtX.jpeg
+411,batch_13/000010.jpg,4160,3120,12.9792,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/20/fdxsatuwx1ui2RatFsYr3Y6xeaSxO11eoPvyZyVY.jpeg
+412,batch_13/000011.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/27/sfks0AIAK4xYqj9liz9QuwBgsGkNvdxLoAwX9vki.jpeg
+413,batch_13/000012.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/27/426uXgHoH9stELOjKkCABWd92yG0efuDPuljyRuo.jpeg
+414,batch_13/000013.jpg,4208,2368,9.96454,7,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/14/1CO1qKMfPH5PxdC6UDJ4YjgonNDe0NfA5QpSTu3v.jpeg
+415,batch_13/000014.jpg,2368,4208,9.96454,7,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/14/RmP3Q8idirog5KZJu8ZxvprkL49CgzrTGVHEZIte.jpeg
+416,batch_13/000015.jpg,3120,4160,12.9792,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/06/22/gNkwnxfCZB64QiCiwkarPSDz74GjGGXvv71ziesI.jpeg
+417,batch_13/000016.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/15/CikdZYV92pwpG84ZhXH1ZuFjpqJJwpKOZYqPxV7t.jpeg
+418,batch_13/000017.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/15/NP4Q5H3hQVXIwm4Ec9PD70XzF1nUAooen0A70ZSs.jpeg
+419,batch_13/000018.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/15/oy5Ayn27rKNciKFcyz0iKCSLS5FpYzJKFWELKkdu.jpeg
+420,batch_13/000019.jpg,3120,4160,12.9792,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/15/ldITUWXg9DIuiX1cI4ifDEUS9tou2UueBnqVgHd1.jpeg
+421,batch_13/000020.jpg,4208,2368,9.96454,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/14/mXDxKbyJv7zNzKZsemhUrVBqKFqdrStcochjop86.jpeg
+422,batch_13/000021.jpg,4208,2368,9.96454,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/14/Jo0PJt1L5WrlxQ76yFCtewH8UxZiSSr16ShYqEZ3.jpeg
+423,batch_13/000022.jpg,4160,3120,12.9792,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/12/Ad2U6aToTl3Gjau7gAvEMd8NCpAYejqg02MkwEHB.jpeg
+424,batch_13/000023.jpg,4208,2368,9.96454,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/18/dYlqh2kzUbPRc1AjRNyOHKcJbQsQWdwH4TYBCjEP.jpeg
+425,batch_13/000024.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/30/8nCx0YMvGNkSk0lKkFIRWHq6FgqthsqEOKZC3r3u.jpeg
+426,batch_13/000025.jpg,3120,4160,12.9792,37,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/01/NTfw2J2nvcvaAZ89uoLP8KuxGfySGWEOmFuhlKST.jpeg
+427,batch_13/000026.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/12/h2XWOHZwHBiosHj8aD1VyYQiysPi4om5VlqiUZf3.jpeg
+428,batch_13/000027.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/uDr6txuRRKBSV9UpZLP8ZdEHVPmHuxQ05Rsalb1u.jpeg
+429,batch_13/000028.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/RLrzTqx0eGgZVQvaksvl84QuRR5vDF1bIX5j9jBE.jpeg
+430,batch_13/000029.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/Ewt2SXShfPIwXmp9lYFPSa4nw1HjRrKK7norUyE6.jpeg
+431,batch_13/000030.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/x8ZdJ6QPL6tzFsDKxrYslSwmVccLiCD4ElpBQHbU.jpeg
+432,batch_13/000031.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/PuJXyeI3WpD4RMZcBePbSLFmXh2wgsrPqUCeOTjh.jpeg
+433,batch_13/000032.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/20Hh1RUyzc26AM0OCdygr5YNZQyGL03eFJmdhRCn.jpeg
+434,batch_13/000033.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/nqlBUV7fdsGybsvxzAXb8CtiXkQ6gDuKPA5NRblS.jpeg
+435,batch_13/000034.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/nWPU2pgxWXM2IjAdFD4b9iV3pUcxfOV3L8f7Wwwr.jpeg
+436,batch_13/000035.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/RLEYkIkZviQmJgnVeipDemAyFRJi5ctLDtGdjk15.jpeg
+437,batch_13/000036.jpg,4160,3120,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/ZPDAygWBji4K5sr8r9TOp2OIiFCmTYX0xjV4Olte.jpeg
+438,batch_13/000037.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/KZmAacU0Ys2XPmG4IAzJFPDVwSBO95MkgvE2IKXi.jpeg
+439,batch_13/000038.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/JNqUEtaltQ7DSoeSygyaT9Hx8DT9yiDodfXLYqYv.jpeg
+440,batch_13/000039.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/g8Q2j2Roqo70f8csmuP8YCM0EyDzOzDtMUw66iUm.jpeg
+441,batch_13/000040.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/OccTh2RrRiah902ul57mSfhmgS7QinD5zilQBaJh.jpeg
+442,batch_13/000041.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/ffsp1Bo6lAK3Ie8XUkxU2Es3sHBslWBmQhxcgQnR.jpeg
+443,batch_13/000042.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/Gb5sE4mb3DZWXHF5WGmY9mFadmwLx95UuZsLAngj.jpeg
+444,batch_13/000043.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/17/0fb36NSU5KbLHR2pGlVkzb3k5a87u7fzBGemYvNk.jpeg
+445,batch_13/000044.jpg,4160,3120,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/16/0k68QlxeXRHkhUOVUAHF8BpZepzsQGUq6rLH42my.jpeg
+446,batch_13/000045.jpg,3120,4160,12.9792,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/17/V7S7kC38l2su711JnuA7ny903oROYMue4lR9aLdc.jpeg
+447,batch_13/000046.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/16/xR35RrvE8xIcO8ligxAZYyFYwc61YwtWNmILTikP.jpeg
+448,batch_13/000047.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/16/arQCUtKYgPpX8id83ZdYj47UGw6fFv6pI7chD6vl.jpeg
+449,batch_13/000048.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/17/bk5exsPeRCjlacFArWzJr4919oKg4flViBpdNn1G.jpeg
+450,batch_13/000049.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/17/mqwVwgvX0EtNWAkdBVxMxrg8whKW7p8qMF0rzoC8.jpeg
+451,batch_13/000050.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/0Oh8eforFp1rfrvzIjCqCf4BzqV1688JxGvR1sh8.jpeg
+452,batch_13/000051.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/UfrUqIkw9Rr297UkSuXp6CtLcp9XngUOOWQEvtfD.jpeg
+453,batch_13/000052.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/QnRqjVfnGgkpyXw1FDMzvE4PnzH6ZC5VXFPU4X4r.jpeg
+454,batch_13/000053.jpg,4160,3120,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/i1mS6qhwLminzBdzf0CE01FOluGp6EKkFUw0u2h0.jpeg
+455,batch_13/000054.jpg,4160,3120,12.9792,20,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/nH5P1qsKPprnAnN0Es0ewk0giMe1An7QRavhyBdC.jpeg
+456,batch_13/000055.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/Xhft5raIkhFuaO06EoiXaJm6BjkKPTKiIfjTehyR.jpeg
+457,batch_13/000056.jpg,3120,4160,12.9792,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/iBlEBLgbyfboKcHJgujP2K054lsGXDMDdaPA3ns8.jpeg
+458,batch_13/000057.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/hV1uPqnGJER6iDmmdgre6YGgxxDqSR5wzHkkCrWT.jpeg
+459,batch_13/000058.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/bY2Tazdw3BSAbnoo53PWCH8xF76z8K1vC9uc0tuu.jpeg
+460,batch_13/000059.jpg,3024,4032,12.19277,11,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/10/SxvEOG2kH1srKAJDUCgaU1ml5TxChG1fN8vXKyJ9.jpeg
+461,batch_13/000060.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/31/GQZuLnYrIvmMDHGShkZlcKuYwdkt5Uqbq1iCMzH0.jpeg
+462,batch_13/000061.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/09/KyJayg6UIlDAjNNNTSQSeOHaDwqOJeyGhMFwBF8x.jpeg
+463,batch_13/000062.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/09/h4oGPbnFeSqbvC37d3vlZXzOjxnItuxfF6fek5du.jpeg
+464,batch_13/000063.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/09/AKzu4MwtqsXsts1iavv7fNj3Fv6VXv2ujjXbOXNK.jpeg
+465,batch_13/000064.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/09/CmsvujpIv5JHIESjldsPPAnlKVWEtow9KhOeVdFB.jpeg
+466,batch_13/000065.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/09/0x9j1Zep8zFHm1ABz45GgLWqzIZ9JjOHgXFQlc25.jpeg
+467,batch_13/000066.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/07/A0AkOhr1GOEqz1YMEQqsEgKmd39C7TyTOd6v67UG.jpeg
+468,batch_13/000067.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/07/5SeDJrh3kZ0Me00wyJEIDEY5L49LZip3OuE99rfI.jpeg
+469,batch_13/000068.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/08/K2gaagmramww0bEbCRl9P4k1Vbyhs6bqLte3U5B5.jpeg
+470,batch_13/000069.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/08/3RIgUm9kSBjCeh1xgcjlmKw3ycv8ZX5hwE6GvSzQ.jpeg
+471,batch_13/000070.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/07/C6uA7jzlCCvsgYtx518nrX51o3jH2Za6MXuJlDXu.jpeg
+472,batch_13/000071.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/07/NCVLkVkn08Q3bM3sEKEOiUJ8jvbGag1KxuPg3UFp.jpeg
+473,batch_13/000072.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/08/WsEewnEUVPydJ5B5we2gNQzsmSdjY2xxQMAWnS61.jpeg
+474,batch_13/000073.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/08/vS2YIHfcpU02mI0DsASvHiO1otz92X69bgVxBOKe.jpeg
+475,batch_13/000074.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/08/ULJQp8SQ50s7gNsFKiS0axdS5B0TQkmPnWa6IL8y.jpeg
+476,batch_13/000075.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/08/72R7bFjYE5ELSTTq3HjTp6nQmZREeg7GOFrgX5zp.jpeg
+477,batch_13/000076.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/08/PTO42s5FccG21ZTc6nOpoPVgfGowycRDytRerw0w.jpeg
+478,batch_13/000077.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/y8CjFDGtSQgyyU6BS3EWbWki4tdUHMvfBSoDsuFR.jpeg
+479,batch_13/000078.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/eSkr49ELHroS42V2mgHOJRpEn2pWzHHzNrzSQeX0.jpeg
+480,batch_13/000079.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/xb3nniNd7zepXYsJysa0wAiTmas6wQw1iV8Ngk2u.jpeg
+481,batch_13/000080.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/Sw8gYz3I3aIDlIeOpXmKymsjfJtuMO5m5lqpTMGE.jpeg
+482,batch_13/000081.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/OHx5FR4duokMD3QAWG0OQR2hedyO8PjCRHk0XF78.jpeg
+483,batch_13/000082.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/cHh1GNgWOouPPlPkGnA6WKqGruLShzjl9jnQYqRx.jpeg
+484,batch_13/000083.jpg,4160,3120,12.9792,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/oAurh7ur2RQPTxIjSuxxF9OSdt6N78ih9SiF3LTU.jpeg
+485,batch_13/000084.jpg,4160,3120,12.9792,9,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/DQh5UuERJCinb5TdqHNZJHuzIYxTITYmSoAjUMeC.jpeg
+486,batch_13/000085.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/d0xSaSz0fyWOZpA3wDHvoZPzZTnSaZRRORkWIxaj.jpeg
+487,batch_13/000086.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/jBeYE4Wpn4QCr3ae93lPE3Zw4cep79bRZtyhcCf2.jpeg
+488,batch_13/000087.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/04/jUGjUiXUVQbWJraMeiXAzUkFjcEKorgZXNXT7jzL.jpeg
+489,batch_13/000088.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/04/OQbTQ4L7ov6EgcOMOruR7kdodyjV9IN96EVSPzuH.jpeg
+490,batch_13/000089.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/04/OcGZJJYKaC0EVlQwATf3v2xH6vMgkzniLg1HFtDj.jpeg
+491,batch_13/000090.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/06/25O4vzUaxDSQU2L3bP9ZEjIUCRHtAqx48luyhPMd.jpeg
+492,batch_13/000091.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/06/8DQC1wTJrf35DBUHRotBxSU5KkCE1E6ONSmKUe7u.jpeg
+493,batch_13/000092.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/06/Kzj1YLhfJSJ3zA9gcIaowfQoqtseC9k4lSHJy7Ol.jpeg
+494,batch_13/000093.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/06/6pfV9U9ltKWx76dMSj0uopUQeb8XWs9jTE04DahQ.jpeg
+495,batch_13/000094.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/UWaxrCrKikB1Xzt86AwAKcCJ0bFLV7OiffX9fSQm.jpeg
+496,batch_13/000095.jpg,3120,4160,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/27/GLdhVMaaokyM8ASH1y4saegMggB5rApniT1o5AdY.jpeg
+497,batch_13/000096.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/Cdh175paqcBxokoMZq1MHljtVC3qEFmwLqHsa6PV.jpeg
+498,batch_13/000097.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/XtPA5lqB1ImRGYwsoPgzKtFLHNJhg1he6i2EdMYw.jpeg
+499,batch_13/000098.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/BO8CwwtTyWmgJGXANpGCw45iEJD8f264CK1pTatd.jpeg
+500,batch_13/000099.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/FsFdy8tIVx1uxBstw4Aa8uHZIlmXJLIGnhgeGOGE.jpeg
+501,batch_14/000000.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/aJhRzBKRRtuPXZ4Hep4iG1Y8438tDhxPcKOaceIP.jpeg
+502,batch_14/000001.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/03/NEpK7xmKhVP0P5O5DuQariSO9lyCTTScis6MoABH.jpeg
+503,batch_14/000002.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/27/upVrsonKEnGuATDyWBax4uu9sqbPj29QVKGQqEKw.jpeg
+504,batch_14/000003.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/27/FAtjEQkwYQMWbZlV6sJCxHVEo4r2CYq6vcnukhSW.jpeg
+505,batch_14/000004.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/25/XSuz5WsJdzleEbQesC8OKc0LImtajwxzbNqEY7vz.jpeg
+506,batch_14/000005.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/11/dW5v3nDUR6i0UFkBpelbncoDceRH4RPqCA6ekCYE.jpeg
+507,batch_14/000006.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/vkzRz14QkToDSyri2I1BfZqzakk5IErV24iYJheX.jpeg
+508,batch_14/000007.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/03/NCDFL8tKGjwTwv4hwV7W76KTAtWWxs8vBxdC5NE1.jpeg
+509,batch_14/000008.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/10/5FajIIbncbJJW85rqj0goWosHDVcJ4OOUHzBbKp2.jpeg
+510,batch_14/000009.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/21/0EzH5ztdVUTapxUs6VguLVfjgSKRD5aaRs3jcZuT.jpeg
+511,batch_14/000010.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/10/9F1sbTqe8LJp0tyZPSDLRYoAWBtJmpBSfwGvxkgh.jpeg
+512,batch_14/000011.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/3tsMjfZjCUitiPXEzCmQdjWosCP5iHM7ikkhvF9a.jpeg
+513,batch_14/000012.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/31/7WrQ4mFbqBNqBVmvWVXOT5TlywoXMt4JF59RrgJM.jpeg
+514,batch_14/000013.jpg,4160,3120,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/10/Hvs8MNxDjBRH5NvKGAMyfWPXB03VswOBFccl8iER.jpeg
+515,batch_14/000014.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/26/lk0pKi8Lh7y9Ap7dTRalk90YjziJjHyIz6fqYE9O.jpeg
+516,batch_14/000015.jpg,4160,3120,12.9792,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/21/4KrU8sgOlTWDdUxc6CrzHgdUEpcB5Rt2vAMpeXfm.jpeg
+517,batch_14/000016.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/24/Zi2hljTvM1oIqzMeHy41GLoZPX30EgIzPl6ZlJ0S.jpeg
+518,batch_14/000017.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/24/sglIowaDHyetwZZjoYRB7moqR3zHhrBz5MGMx61m.jpeg
+519,batch_14/000018.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/07/nOu8CDEFImBQJZ1b7Y1XXRULpubUEbaSsUiN8uhP.jpeg
+520,batch_14/000019.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/05/KFuIhqKsf3Fn4ysIq1KdIrmeniG4PlkVLPiTv7Hg.jpeg
+521,batch_14/000020.jpg,4160,3120,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/05/Keax3rWcOyeKELZxyZvdL4cgtYYf0qFkGuPgyzvk.jpeg
+522,batch_14/000021.jpg,3024,4032,12.19277,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/30/e09VRWhlesBfA75E5wFCg2pLBaQTfPveoKzAKkO3.jpeg
+523,batch_14/000022.jpg,3456,3456,11.94394,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/01/cewNC2EAi7Nelp8896kDW7bgTMJeDDQiSUuiJlf5.jpeg
+524,batch_14/000023.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/02/8tNQ24xZJggwCpDLcUPf39Q4V9WSA72JILsRN1TV.jpeg
+525,batch_14/000024.jpg,3120,4160,12.9792,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/02/lfkSqW2Rty5f3ClVo0gpzW3ktQdUeGhftSPjcA6a.jpeg
+526,batch_14/000025.jpg,3120,4160,12.9792,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/14/KpHyFfAALpwFRK4MP2NnpHyelB9Dx5qzjCH0CHRT.jpeg
+527,batch_14/000026.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/WN8uP517CJOSIOWSf1Xp5CufEq0bevBC3FoYuzxN.jpeg
+528,batch_14/000027.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/fxELaFe56m4xFP0XOK2Ug3hGFmBfPkERhIlBZb2B.jpeg
+529,batch_14/000028.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/9oxNPx53JStAhDNv5BupZUGjCZROXxKpbZHShfFK.jpeg
+530,batch_14/000029.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/k1PZpRG4bu33X5hRRHGPOaGCT71s1jE51y0ifvvU.jpeg
+531,batch_14/000030.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/IQPBYnDT5XvMbEke1gcqPCpUiroLGKEYKK2qYZSv.jpeg
+532,batch_14/000031.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/107/c5RwXDDv1uoEvuVwiI0JH3FBLjhKExdNLAuWTyIS.jpeg
+533,batch_14/000032.jpg,4032,3024,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/conb2WDLAbvdogaifPp4Vv4Y6ct27gtPHKKC0A5K.jpeg
+534,batch_14/000033.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/fNaP2fTYmWx9OkRW3l5c8FWW1eGnTHMS5nFykJ2J.jpeg
+535,batch_14/000034.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/hTbefA7Ps14lasyLTAM4CaGBw6aHbTXHo2bO31wq.jpeg
+536,batch_14/000035.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/1b3NLDIRjYdR3KGJXeLvmJ1m8hWAkcEGidFCtNCg.jpeg
+537,batch_14/000036.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/HVABDNzfuiYXJWKiZuNaAHbOVruTlSIZkgE4NypW.jpeg
+538,batch_14/000037.jpg,3024,4032,12.19277,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/My8Xh2NV2pGr0wTCZnobpYDZaIpiH2VPTmbyxLsU.jpeg
+539,batch_14/000038.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/EGesxEIpnYlkkKoJGqPxMiHycvlYhaWVZ5j5alOj.jpeg
+540,batch_14/000039.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/GTlX6yKUDeVu5q9vKln6hi9NsP5hbeA3tLrWdIW5.jpeg
+541,batch_14/000040.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/OTE0xEjED4VQxHnaWP3DufJ6WpeKh0rP6kYlOlsQ.jpeg
+542,batch_14/000041.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/OCXIdMc4w1weQme3kKh65DfMJGrClJEPZEoWY5w4.jpeg
+543,batch_14/000042.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/sa0NtBZitc6Yj5hjMnWG0apAi1hRCMLQhLZOeufl.jpeg
+544,batch_14/000043.jpg,4032,3024,12.19277,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/ZvmhG5ZLMLtUdM3BvVMAEkiBiUy105B4r2taO6gy.jpeg
+545,batch_14/000044.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/9J0K4767dgqJpaUnly998Pv4bKbZfs8k2oLO7e4z.jpeg
+546,batch_14/000045.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/ejfodcWNTCzGurzrLgUOvcNAh3VL5r5hSUrgt7Vz.jpeg
+547,batch_14/000046.jpg,4032,3024,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/hNFbLBTEpz0bhO98zzaYPTaPbOHYB0kCuf6rH2bI.jpeg
+548,batch_14/000047.jpg,3024,4032,12.19277,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/k45jnW0YOJHY4sLyGsR7uXcSM2DDeYdY8iKkYNIb.jpeg
+549,batch_14/000048.jpg,842,474,0.39911,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/376/GUuRh52FfBsDEVLpa1hIpbS4fSoMqjVwxBWn6D8o.jpeg
+550,batch_14/000049.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/AbChskYC4TDXQlsCdxslDiFqSzwR4N8wCo4C7qgL.jpeg
+551,batch_14/000050.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/WqPMwKlDFjYlfZOq23jEXZum42sYpuTgTtvWKqZq.jpeg
+552,batch_14/000051.jpg,4032,3024,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/D5Defy8Niez3Q7i00JZbwRz1Qx5axoEF7UWOSnxt.jpeg
+553,batch_14/000052.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/RkfEyPMHlQmelTe8j6W6Sxv7FHLMJ0u3MTL3ljLU.jpeg
+554,batch_14/000053.jpg,4032,3024,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/ACOhPCRw8Lw40U5m7qgUwbPLeeA0SRaNQK9KrGYZ.jpeg
+555,batch_14/000054.jpg,4032,3024,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/YaOwRx3JAhGHFpoXhyR8SDqKIUnCxIB739P7J0sv.jpeg
+556,batch_14/000055.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/FPfHpd1KUc2W9q8in99wsS4LQDz87SAxqX7H5MtL.jpeg
+557,batch_14/000056.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/2Q4ZePOGjurJCpu3E1YyBIF6FVPOdqAlA2WC0fRi.jpeg
+558,batch_14/000057.jpg,4032,3024,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/hD31a1mgnybc9aTz1XAzXtfv9jjq97oeLQk40QKf.jpeg
+559,batch_14/000058.jpg,4032,3024,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/i6kkFTDBNIuOJ9a9jscGPclJ48XhU8CPHSdfXe23.jpeg
+560,batch_14/000059.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/Vz8dHw3JYJ2nUsrsxqceEK5rRurD5tRu3WHWAOqp.jpeg
+561,batch_14/000060.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/bmBN1JxNfrmwCpupPg9VspIY8emm8yu3gGCGEgIu.jpeg
+562,batch_14/000061.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/d8XRalFOJqDlFSFCVfdjghoQJvmHxQrZ6KmB7QCr.jpeg
+563,batch_14/000062.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/08/qUkbVbFIdp1GALezUAeE4Bvmxg7nJgSMqF9evxvf.jpeg
+564,batch_14/000063.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/wbGLAx78SPv3FfIQ5KKWKg6WSYjqCKB7IWgEYtYX.jpeg
+565,batch_14/000064.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/ebeqK0DXx2aiSIghI3dmjnhS83JHvLwKGSUYNn3l.jpeg
+566,batch_14/000065.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/WM3043LuzXwvn8jIxxyVxxyQ3FlDNjobaFzxbTy8.jpeg
+567,batch_14/000066.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/LW3pyjbPtWQndYKEQt5xtHN4s2cpT5NzX4CW97wR.jpeg
+568,batch_14/000067.jpg,3024,4032,12.19277,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/IBLxkjsO24AGpFzO7iVh1q8Ky8phCTu50gSZWSqO.jpeg
+569,batch_14/000068.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/CF2Ju72TOelYgPwz4l6WcNzR0TykRuNyjqwpTQup.jpeg
+570,batch_14/000069.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/GlZPJi0OK5hFWLsKGmsCU9T9eRp6FvvBl960Zgxy.jpeg
+571,batch_14/000070.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/h9zCk4eTK72C8Vds2laHMZmsPaRSIqU4RkysO4JN.jpeg
+572,batch_14/000071.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/omjION0evbzB6YHZ4gwAiZLS6nBaPyyPsZowlnwk.jpeg
+573,batch_14/000072.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/MwbyFjAhX01Z38d6KthL9bFcJbcXQhGMirJAqUrN.jpeg
+574,batch_14/000073.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/WFJdB2Oo41p3KBBX7hbGS8hsoscqELzSxwQvs3sH.jpeg
+575,batch_14/000074.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/Bhpd7JL7KTu7IuUPE9jUFiVvk6RiXHXuttjHcvlp.jpeg
+576,batch_14/000075.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/BB3UJP1fAV0LzYzdbLRZspOKYJS3xi3KQXEFgSwG.jpeg
+577,batch_14/000076.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/700/GuPWP9pa1FyjsgUoWelStz2qGR2n10tO6Mfdt21j.jpeg
+578,batch_14/000077.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/pxx7Jdo9IYOZEH49Aqpj12iCJ3yEKcKGd0eWaXxW.jpeg
+579,batch_14/000078.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/mFPl03uGfXhpUoyzsShNo3opthI0oe0dFsvlg5Dl.jpeg
+580,batch_14/000079.jpg,3024,4032,12.19277,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/2vvwiCyQbPf9mw08Zso64cprLCQQDvv01k7LHYt0.jpeg
+581,batch_14/000080.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/VNgmuRkKgVVyIgwJnCITECDEdJdbFD6gFZpxxnlA.jpeg
+582,batch_14/000081.jpg,3024,4032,12.19277,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/J0Ors1rts9CKkJrW4gQOJvgQliw5s1ZFITm74uMw.jpeg
+583,batch_14/000082.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/WcyPp8T6blPQC9M9iQ0svKEDoMJd86K4uftHppLx.jpeg
+584,batch_14/000083.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/zqPWSQr9Nx3GahNNcH1ZH4tyOh3VNYybeutTP5K7.jpeg
+585,batch_14/000084.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/ucCflYvXr4WhkNapgRRKDNMgOEI70Sh4GblmqSwH.jpeg
+586,batch_14/000085.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/ad6sxDmJtgSdhcUPdbGmVF8FMXlNN2y1c7ggFs6Y.jpeg
+587,batch_14/000086.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/TBuxMJsPd1BG2q9WeCj8r6WzJNiKrBDEjDKqXfOH.jpeg
+588,batch_14/000087.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/58NMVIrG5LXat9ARiAysOy4kgm4RWWfN14XxWHyI.jpeg
+589,batch_14/000088.jpg,3024,4032,12.19277,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/ZDVnOPJQejDRgNyqQUYuJoxpeqHuW4zlJr42jaDD.jpeg
+590,batch_14/000089.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/t282TRGxGN0DVrpcs2fZp3kvroR9PHGcG1cRLKzv.jpeg
+591,batch_14/000090.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/VITHxFyZAU045AzlzGeqoM1jNCknjgFOdaBJum3o.jpeg
+592,batch_14/000091.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/OBvWO16OUzLxTsAqxj14YwwI3zyVbVRLpyguM25Y.jpeg
+593,batch_14/000092.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/dL2HGE4Y3kRoSWZyNNQfJN4QIeQEubZBSjSV3mx1.jpeg
+594,batch_14/000093.jpg,3024,4032,12.19277,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/3aKi7TzhXSJosN8HMNzRWPH4uxj68LkbJfWdnkKj.jpeg
+595,batch_14/000094.jpg,3024,4032,12.19277,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/yAJH9fshvmsjXl2qQrODzN80WF7E0jApGwHSwsQH.jpeg
+596,batch_14/000095.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/e7OL3uqYlzZCFfC49GhzjWZlOaIK1tZxV1C0jfnT.jpeg
+597,batch_14/000096.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/nk6kkJjUVtD58kaq1G7JKHZtHhsFQ40QZribBtuX.jpeg
+598,batch_14/000097.jpg,3024,4032,12.19277,26,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/C91xwhLziyyte7wRGOSeXFWvZyXqgFjGhtt4Zvr3.jpeg
+599,batch_14/000098.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/t8o33HUu8Hts6VrjmqEjiLpKrPLBbI9EAsM7e2St.jpeg
+600,batch_14/000099.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/AxssZDpU4GPrsB4AqWVneQmSjUpMkAzSbYXHaXN1.jpeg
+601,batch_15/000000.jpg,3024,4032,12.19277,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/L5l1k2O1wNpqPzmQ4wVzAimI10gWatOs8AbBlbtf.jpeg
+602,batch_15/000001.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/mGcnInNAyJ7W3vRI4QgLPraEKboFO6qg1sn6kBZ9.jpeg
+603,batch_15/000002.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/UR3pkQNiAJFOCWpm6T6yiC95ewmDuqmWvvd8l8S3.jpeg
+604,batch_15/000003.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/i3w07uOxYXwtVnraXIeVnfixBntNdhOTYHd4yZmB.jpeg
+605,batch_15/000004.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/1n6cV3FHEyCsGtLO2jrHReiDW6gfJYFKS3LPDvO5.jpeg
+606,batch_15/000005.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/C94h0jsQAd6HO5qBqDsumETAVTLv07v3TaglBdn4.jpeg
+607,batch_15/000006.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/Yw8PDrGgZoku2hPz1M33nZ484GMWRjEa0WmGZmPa.jpeg
+608,batch_15/000007.jpg,3024,4032,12.19277,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/rcafsqgGZuwmnkWF9Gc0KMBZF1MDOYEs5TJgU0r3.jpeg
+609,batch_15/000008.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/FnzdI2YpPTzKFcxOampwxxUnNC3Rxy2kNJ3n40hn.jpeg
+610,batch_15/000009.jpg,3024,4032,12.19277,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/5MHeKNOYStNuJgAQ67sDXDHj19Fvzg5xAAKvOmB3.jpeg
+611,batch_15/000010.jpg,3024,4032,12.19277,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/nBB4DrTArioeJMbBT4HHHWpHySz03Cs3VDpWMHQi.jpeg
+612,batch_15/000011.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/aicrMWPvLRCYIeX29rVCbn65WYRTflg3TzUjY63U.jpeg
+613,batch_15/000012.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/pT2HL22g8fCeZYwkQfmpJMMUSR1u9drksnz3WlWs.jpeg
+614,batch_15/000013.jpg,3024,4032,12.19277,7,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/764/PkO8rS9OIzDwzTzmqpJWQQBGK726Ge2KgcHy2x3X.jpeg
+615,batch_15/000014.jpg,2448,3264,7.99027,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/21/NEoNUR2LSisMfiq1O5cWA2nCdfkbXPVxSdo6cNCi.jpeg
+616,batch_15/000015.jpg,3264,2448,7.99027,12,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/21/VKZUveiAOjoUW9cgg23A3n2AYeChHdoTFWoN3sFD.jpeg
+617,batch_15/000016.jpg,2448,3264,7.99027,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/21/JkZpf2MLOuMitN6ZaN6UnP4Ab9TnL41qHlpyeBkA.jpeg
+618,batch_15/000017.jpg,2448,3264,7.99027,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/21/6GL5V0YjsgMCtnb6Eb50HRk2WFq78lteGqjTUGn0.jpeg
+619,batch_15/000018.jpg,1536,2048,3.14573,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/02/05/MXamrp44Bm4pq84TDjN2dPSkuH4g2vgfRLb1e45x.jpeg
+620,batch_15/000019.jpg,2048,1536,3.14573,11,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/02/05/cIlqKZonJFNdOlAxiTxTLvuycyB3Z250ivBTOmqs.jpeg
+621,batch_15/000020.jpg,2048,1536,3.14573,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/02/05/4LZxR38m14BaN9dnvh6lvayv4XJDRoeqq7GWKxGo.jpeg
+622,batch_15/000021.jpg,1536,2048,3.14573,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/02/05/xeOTxhBkQ7o80Iw96ImpkfiXWjEinrjK8NVXmztL.jpeg
+623,batch_15/000022.jpg,1536,2048,3.14573,9,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/02/05/DhV1eVRap3tytNWbZ1vQfckWqevhCMn7zj8ZBTvS.jpeg
+624,batch_15/000023.jpg,1536,2048,3.14573,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/02/15/MoVgtX2BDDk8bWVtt7Czu3rLErgUhPoAA70orB4g.jpeg
+625,batch_15/000024.jpg,1536,2048,3.14573,14,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/15/Oo4QoSiRudkdRT4h0YEovpTZ1S5vjGtLQBjaNXH6.jpeg
+626,batch_15/000025.jpg,1536,2048,3.14573,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/15/NtqhicA757EJiYn29cEqRiO0n7E5TOlOHRdMKdGp.jpeg
+627,batch_15/000026.jpg,1536,2048,3.14573,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/15/1QdQ2Oh9jO7161AABdXCyTty8xO3in7K3y9GJWMk.jpeg
+628,batch_15/000027.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/15/1Nb1dDfZHtSwykp1r1nx5CFoEE8X8OGcspub9jvf.jpeg
+629,batch_15/000028.jpg,1536,2048,3.14573,14,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/01/26/MzBxZFbUdLKntLqG6D91HKorvANYwz4wFHRadRKs.jpeg
+630,batch_15/000029.jpg,1536,2048,3.14573,29,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/01/26/kgid0jrAJUOyfL1uuZa0tFYJcsqXaXjhAsJ09R9r.jpeg
+631,batch_15/000030.jpg,1536,2048,3.14573,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/01/26/aUbWTQHr17Y0HnmIM86Tm1gCNAvDHbMjVAaQIPoE.jpeg
+632,batch_15/000031.jpg,3024,4032,12.19277,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/24/ncbp4iYxkLCkKYg6iJoR0cRIPQDssHK7UezcrFhC.jpeg
+633,batch_15/000032.jpg,4032,3024,12.19277,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/24/2Ub46sT99Q90LOTlmMnXXs6w0McnCEB2BH0mmB28.jpeg
+634,batch_15/000033.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/24/sSE9odnGpz9iydIcuweAewFUk2pDBDPLLQYikz7C.jpeg
+635,batch_15/000034.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/24/e9RC2c0jLAXo17Jj5aPQ4EKdivZQS9p7DXV3HTav.jpeg
+636,batch_15/000035.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/OMt9Imf1wcU4fAcLdzwojqxT1mEvFDBbqz2sHZ4O.jpeg
+637,batch_15/000036.jpg,3024,4032,12.19277,17,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/2Jj9ssruFI2fnnbND2UOy1PS1x3P2XlL0BpBVyLp.jpeg
+638,batch_15/000037.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/CF5AqEVDOzpXzGB4WWPs1KZqWaHnUkWArtoHXvUD.jpeg
+639,batch_15/000038.jpg,3024,4032,12.19277,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/9HdvF1u811i8k0XeYtZHIJdepR5r2O3WhNlLKtR7.jpeg
+640,batch_15/000039.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/pFhMGDhpRUnentO2m0cbvORYlKK22gsH4qeseaFo.jpeg
+641,batch_15/000040.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/1irxrQqOC1SOvTGQBrNjbnHtL3eHnf6huyHJhqNW.jpeg
+642,batch_15/000041.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/Jz1jjhGuyBrFtm5f5i4SQ4lx6UXVpYJOBweCkjjR.jpeg
+643,batch_15/000042.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/kjJblHHoxEkE6kqW2KQeh7khQA1Vf0SOHwexeOsn.jpeg
+644,batch_15/000043.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/02/12/3jW1k8cfLfn8j99NhCWuxTlKsGVLULD9atoASc2n.jpeg
+645,batch_15/000044.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/02/12/cBnXDf1FB49jOS0EWdVPg4kl1rVJqoDdHmO1UcMI.jpeg
+646,batch_15/000045.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/02/12/6X1yNVJm9pm5RMXmIybIwIRfYvgDEFebHl4yINEL.jpeg
+647,batch_15/000046.jpg,3264,2448,7.99027,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/23/r32Gf0TxYDB69ZUtQwn9cdHsZYmEDUXIY3CpD2VK.jpeg
+648,batch_15/000047.jpg,3024,4032,12.19277,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/dLVNOCFH5mlwf4ITLBVvSdjDRoNTjms4gBtuNqJr.jpeg
+649,batch_15/000048.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/gWCEkivbkjMctYnCFqD1NaV8UWreSrTTxE4D1swx.jpeg
+650,batch_15/000049.jpg,3024,4032,12.19277,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/TcZ0wQGfNnPAQPVz5ckhYjQ7Th7DNsWvAA7LOWNt.jpeg
+651,batch_15/000050.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/nbuKLysZAnbRsXrehCklCbbryXVsb2TFhfoSzV2e.jpeg
+652,batch_15/000051.jpg,3024,4032,12.19277,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/9y9u6Q82zUpFfeUBbmeEQeBfvlbpNxwOjXEWzC1N.jpeg
+653,batch_15/000052.jpg,3024,4032,12.19277,7,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/cwDglpBItKAYeo3sa4JZwvUA2UCcdCuKYEeFRlqM.jpeg
+654,batch_15/000053.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/TDnMeqRXg7B4sayyCPdFhQWaHfHMsGtubhwUxq55.jpeg
+655,batch_15/000054.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/cvqu42bXZ6edYFEPUU7V78OWgVZXsTOZeWqEfDCZ.jpeg
+656,batch_15/000055.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/Clkv0XmL4Ljo97izdnxfwh1tgZ1cl8cpA0GLZOIU.jpeg
+657,batch_15/000056.jpg,3024,4032,12.19277,5,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/0AuZ8iMUdcKOVqLFwI4467e4smSjGllWkACcq7jV.jpeg
+658,batch_15/000057.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/MYN6gB0AivkEk8Qg676qnsxS4V2nEDHGKW60OSxz.jpeg
+659,batch_15/000058.jpg,3024,4032,12.19277,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/bLWbA62Iz7UVY4Zudm7kKFIoiWjKOGvDlyNwf9rQ.jpeg
+660,batch_15/000059.jpg,3024,4032,12.19277,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/WiqGtL52izE5fDmBcj28vmdrountipp4hhacsdrJ.jpeg
+661,batch_15/000060.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/05/lOZMi04TW1dDzaTYj9PzhSpOYFyhFvjHB8SxHvUV.jpeg
+662,batch_15/000061.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/23/XHL0IOxYtnDNCk78r202jM8HB0EjrRk7I9vhjF9H.jpeg
+663,batch_15/000062.jpg,2048,1536,3.14573,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/21/alWpJ8mZtZ3kbgMBb1fn1R7l5hQdSQBX7BCUo5kF.jpeg
+664,batch_15/000063.jpg,3264,2448,7.99027,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/02/z9HRAmCClE5x4QxHVeCUhHUcpMKAE7cLsfKCg5QP.jpeg
+665,batch_15/000064.jpg,4032,3024,12.19277,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/27/1xrEl2gcrXSW3F5ZdyUhPGejr8CdB9GjBTEoVW9O.jpeg
+666,batch_15/000065.jpg,4032,3024,12.19277,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/27/xe9orYAnqEvy9AEUavMfYoxtT27PUWorV3Mnpmru.jpeg
+667,batch_15/000066.jpg,4032,3024,12.19277,8,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/27/fehTRWJYenyvUUaoaNKsWKiIjmWXqjxEvwHKAIJo.jpeg
+668,batch_15/000067.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/03/R6LzUiqxF1t3r4VjpCc6Bg62OEygDk8zfGEGpqyd.jpeg
+669,batch_15/000068.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/03/C43svltJ82xrgtT2YlOVTvPtMFFLuiQ4XvwxkRry.jpeg
+670,batch_15/000069.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/03/UrCL0ld6ePFExmgRQhrHnG46posXiwQcoFOGGIV8.jpeg
+671,batch_15/000070.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/03/ZLWmk5FwlRwtyYxPIXPTp9dq1pgzZp7FgX5l4hvi.jpeg
+672,batch_15/000071.jpg,2448,3264,7.99027,4,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/31/wTMf2X4zPFkhKQdYuGRmMobqa6p9qtVuUaq2Qaek.jpeg
+673,batch_15/000072.jpg,1536,2048,3.14573,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/12/iFNAA7JnYGdx9tx315GcZQZUf6dH0E7khiRjkfJO.jpeg
+674,batch_15/000073.jpg,1536,2048,3.14573,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/12/8kCTj91znRmtArxjejWgfFYJXRCPHD7LzVc5dF0Z.jpeg
+675,batch_15/000074.jpg,2048,1536,3.14573,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/01/21/xKkGejCohal6EZ3DKtPturqNSuimkD9IjUrfj9Iw.jpeg
+676,batch_15/000075.jpg,1536,2048,3.14573,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/01/21/BJJsO4LNyM2KifQO6t6IGbIwpE6ZWttws5ZE6rjg.jpeg
+677,batch_15/000076.jpg,2048,1536,3.14573,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/13/4Vx1szOnZyU5mU2MF39N2bb4qzNUJvQFjIYiZ64I.jpeg
+678,batch_15/000077.jpg,2048,1536,3.14573,2,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/13/qtxh1JJ4zhE8R3AQJGLaM1nH4DbLDvglhhlDXU6A.jpeg
+679,batch_15/000078.jpg,2448,3264,7.99027,6,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/26/SXSEeE3SX9446rtxa8xgI2DpCsMPbCyhwrqUBvEy.jpeg
+680,batch_15/000079.jpg,2448,3264,7.99027,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/26/r5By2NZUozMsZTexm649uLQ2gk1osmfCbjMTt5lL.jpeg
+681,batch_15/000080.jpg,1536,2048,3.14573,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/09/NzpcElZTIgE4bI8pLiwXAZwfHZr7QFChI4byF9Am.jpeg
+682,batch_15/000081.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/27/yCXHO4RoXHiibFDRJjWMSGH4fD9OhWdcQDnRkMDe.jpeg
+683,batch_15/000082.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/13/XHePr7AcpmDs4CIZ23gMl2NiGw4eZQFsqljqRKVB.jpeg
+684,batch_15/000083.jpg,1536,2048,3.14573,1,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/nzxNUjAiteVBHI7qp85QdhPYvaiBZIS4g5RvuUA8.jpeg
+685,batch_15/000084.jpg,3264,2448,7.99027,3,ODBL (c) OpenLitterMap & Contributors,https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/08/5cFkc7QtoCLrBvfMwwsY5VHbjZBJVic9zk2qlj7W.jpeg
+686,batch_2/000000.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911550337.jpg
+687,batch_2/000001.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855674961.jpg
+688,batch_2/000003.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889037473.jpg
+689,batch_2/000005.JPG,2448,3264,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911552327.jpg
+690,batch_2/000006.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939416605.jpg
+691,batch_2/000007.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066236714.jpg
+692,batch_2/000008.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978354478.jpg
+693,batch_2/000009.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889040103.jpg
+694,batch_2/000010.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939418515.jpg
+695,batch_2/000012.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855679411.jpg
+696,batch_2/000013.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911556627.jpg
+697,batch_2/000015.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939420395.jpg
+698,batch_2/000016.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855681931.jpg
+699,batch_2/000017.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978359458.jpg
+700,batch_2/000018.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911559587.jpg
+701,batch_2/000019.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978361098.jpg
+702,batch_2/000020.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889047093.jpg
+703,batch_2/000021.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889047743.jpg
+704,batch_2/000022.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855685701.jpg
+705,batch_2/000023.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889049683.jpg
+706,batch_2/000024.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911562237.jpg
+707,batch_2/000025.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889050463.jpg
+708,batch_2/000026.JPG,3264,2448,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066242794.jpg
+709,batch_2/000027.JPG,3264,2448,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889051333.jpg
+710,batch_2/000029.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911564227.jpg
+711,batch_2/000031.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855689771.jpg
+712,batch_2/000032.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889052653.jpg
+713,batch_2/000033.JPG,2448,3264,7.99027,9,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911565907.jpg
+714,batch_2/000034.JPG,2448,3264,7.99027,8,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855692151.jpg
+715,batch_2/000035.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889054403.jpg
+716,batch_2/000036.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803521842.jpg
+717,batch_2/000037.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066245974.jpg
+718,batch_2/000038.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939431325.jpg
+719,batch_2/000039.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889056553.jpg
+720,batch_2/000040.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889057203.jpg
+721,batch_2/000041.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911572207.jpg
+722,batch_2/000042.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889058283.jpg
+723,batch_2/000043.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911574107.jpg
+724,batch_2/000044.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939435375.jpg
+725,batch_2/000046.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066254014.jpg
+726,batch_2/000047.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803529882.jpg
+727,batch_2/000048.JPG,2448,3264,7.99027,37,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889060803.jpg
+728,batch_2/000050.JPG,2448,3264,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889061403.jpg
+729,batch_2/000051.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939437955.jpg
+730,batch_2/000052.JPG,2448,3264,7.99027,8,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803532112.jpg
+731,batch_2/000053.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066258334.jpg
+732,batch_2/000054.JPG,2448,3264,7.99027,9,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855707671.jpg
+733,batch_2/000055.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855708551.jpg
+734,batch_2/000056.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066260544.jpg
+735,batch_2/000057.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978375058.jpg
+736,batch_2/000058.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855710851.jpg
+737,batch_2/000059.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911587657.jpg
+738,batch_2/000060.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939444585.jpg
+739,batch_2/000061.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889071413.jpg
+740,batch_2/000062.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939445485.jpg
+741,batch_2/000063.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939445965.jpg
+742,batch_2/000064.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939446335.jpg
+743,batch_2/000065.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855713161.jpg
+744,batch_2/000067.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889074593.jpg
+745,batch_2/000068.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911590747.jpg
+746,batch_2/000069.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911591877.jpg
+747,batch_2/000070.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855714981.jpg
+748,batch_2/000071.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855715381.jpg
+749,batch_2/000072.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066269614.jpg
+750,batch_2/000073.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889078143.jpg
+751,batch_2/000074.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855717521.jpg
+752,batch_2/000075.JPG,3264,2448,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889079393.jpg
+753,batch_2/000076.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889079733.jpg
+754,batch_2/000077.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939449615.jpg
+755,batch_2/000079.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889080603.jpg
+756,batch_2/000080.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803543742.jpg
+757,batch_2/000081.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978380738.jpg
+758,batch_2/000082.JPG,2448,3264,7.99027,9,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978381248.jpg
+759,batch_2/000083.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803546272.jpg
+760,batch_2/000085.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911601367.jpg
+761,batch_2/000086.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803548232.jpg
+762,batch_2/000014.JPG,2442,2597,6.34187,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889085893.jpg
+763,batch_2/000030.JPG,2214,3264,7.2265,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939452025.jpg
+764,batch_2/000049.JPG,3163,2448,7.74302,10,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066278544.jpg
+765,batch_2/000088.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066278964.jpg
+766,batch_2/000089.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889087173.jpg
+767,batch_2/000090.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803550992.jpg
+768,batch_2/000091.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911604417.jpg
+769,batch_2/000092.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911605027.jpg
+770,batch_2/000093.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855726521.jpg
+771,batch_2/000094.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939454525.jpg
+772,batch_2/000095.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889089153.jpg
+773,batch_2/000096.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939455235.jpg
+774,batch_2/000097.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889089933.jpg
+775,batch_2/000098.JPG,2448,3264,7.99027,8,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889091053.jpg
+776,batch_2/000099.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978388948.jpg
+777,batch_2/000084.JPG,1925,1408,2.7104,8,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939458455.jpg
+778,batch_3/IMG_4972.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889120223.jpg
+779,batch_3/IMG_4977.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855755661.jpg
+780,batch_3/IMG_4978.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939486395.jpg
+781,batch_3/IMG_4980.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939487015.jpg
+782,batch_3/IMG_4992.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911642107.jpg
+783,batch_3/IMG_4994.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889122913.jpg
+784,batch_3/IMG_4996.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066307114.jpg
+785,batch_3/IMG_4997.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066308414.jpg
+786,batch_3/IMG_4998.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978416818.jpg
+787,batch_3/IMG_5002.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855757651.jpg
+788,batch_3/IMG_5003.JPG,2448,3264,7.99027,18,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978418908.jpg
+789,batch_3/IMG_5036.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803587912.jpg
+790,batch_3/IMG_5039.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939491865.jpg
+791,batch_3/IMG_5040.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939492365.jpg
+792,batch_3/IMG_5041.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939492805.jpg
+793,batch_3/IMG_5042.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855759571.jpg
+794,batch_3/IMG_5043.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066317984.jpg
+795,batch_3/IMG_5044.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911652517.jpg
+796,batch_3/IMG_5045.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855760881.jpg
+797,batch_3/IMG_5046.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066320004.jpg
+798,batch_3/IMG_5048.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911653737.jpg
+799,batch_3/IMG_5049.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803603292.jpg
+800,batch_3/IMG_5050.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803604122.jpg
+801,batch_3/IMG_5051.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889139803.jpg
+802,batch_3/IMG_5052.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855767551.jpg
+803,batch_3/IMG_5053.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939499105.jpg
+804,batch_3/IMG_5054.JPG,2448,3264,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855768871.jpg
+805,batch_3/IMG_5055.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855769721.jpg
+806,batch_3/IMG_5056.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939500395.jpg
+807,batch_3/IMG_5057.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911663797.jpg
+808,batch_3/IMG_5058.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978435108.jpg
+809,batch_3/IMG_5060.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911665127.jpg
+810,batch_3/IMG_4852.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939502215.jpg
+811,batch_3/IMG_4854.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978436608.jpg
+812,batch_3/IMG_4855.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939502675.jpg
+813,batch_3/IMG_4856.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939502875.jpg
+814,batch_3/IMG_4859.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911667437.jpg
+815,batch_3/IMG_4860.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889150533.jpg
+816,batch_3/IMG_4862.JPG,2448,3264,7.99027,8,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803608982.jpg
+817,batch_3/IMG_4865.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889152403.jpg
+818,batch_3/IMG_4868.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939504865.jpg
+819,batch_3/IMG_4869.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911670987.jpg
+820,batch_3/IMG_4874.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889157373.jpg
+821,batch_3/IMG_4875.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889158193.jpg
+822,batch_3/IMG_4876.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803615012.jpg
+823,batch_3/IMG_4877.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066341784.jpg
+824,batch_3/IMG_4878.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803620622.jpg
+825,batch_3/IMG_4879.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803621202.jpg
+826,batch_3/IMG_4883.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803622972.jpg
+827,batch_3/IMG_4887.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939511145.jpg
+828,batch_3/IMG_4889.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978454068.jpg
+829,batch_3/IMG_4891.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066350084.jpg
+830,batch_3/IMG_4893.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889171123.jpg
+831,batch_3/IMG_4895.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978458878.jpg
+832,batch_3/IMG_4897.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855798171.jpg
+833,batch_3/IMG_4898.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855798821.jpg
+834,batch_3/IMG_4901.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855799451.jpg
+835,batch_3/IMG_4902.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939522685.jpg
+836,batch_3/IMG_4907.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066359274.jpg
+837,batch_3/IMG_4911.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066359864.jpg
+838,batch_3/IMG_4913.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066361194.jpg
+839,batch_3/IMG_4914.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889179093.jpg
+840,batch_3/IMG_4915.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855803151.jpg
+841,batch_3/IMG_4916.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803638652.jpg
+842,batch_3/IMG_4917.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939525955.jpg
+843,batch_3/IMG_4919.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803639262.jpg
+844,batch_3/IMG_4921.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066364864.jpg
+845,batch_3/IMG_4922.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911699207.jpg
+846,batch_3/IMG_4924.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855805651.jpg
+847,batch_3/IMG_4926.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911701247.jpg
+848,batch_3/IMG_4928.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939529825.jpg
+849,batch_3/IMG_4932.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978469458.jpg
+850,batch_3/IMG_4934.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978469938.jpg
+851,batch_3/IMG_4936.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911705417.jpg
+852,batch_3/IMG_4939.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855808451.jpg
+853,batch_3/IMG_4941.JPG,3264,2448,7.99027,20,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855809301.jpg
+854,batch_3/IMG_4961.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978471308.jpg
+855,batch_3/IMG_4963.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939534205.jpg
+856,batch_3/IMG_4964.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066372284.jpg
+857,batch_3/IMG_4965.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855812501.jpg
+858,batch_3/IMG_4966.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855816221.jpg
+859,batch_3/IMG_4967.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911710847.jpg
+860,batch_3/IMG_4969.JPG,2448,3264,7.99027,13,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889195133.jpg
+861,batch_3/IMG_4971.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978477838.jpg
+862,batch_3/IMG_4881.JPG,2448,3085,7.55208,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066375304.jpg
+863,batch_3/IMG_4929.JPG,2448,3011,7.37093,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803644762.jpg
+864,batch_3/IMG_4950.JPG,2448,2607,6.38194,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889197533.jpg
+865,batch_3/IMG_4857.JPG,3264,2290,7.47456,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066375864.jpg
+866,batch_3/IMG_4948.JPG,2448,2470,6.04656,17,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889198273.jpg
+867,batch_3/IMG_5037.JPG,2448,2858,6.99638,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889198593.jpg
+868,batch_3/IMG_5061.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066376694.jpg
+869,batch_3/IMG_5063.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803646592.jpg
+870,batch_3/IMG_5064.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911713097.jpg
+871,batch_3/IMG_5065.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978482718.jpg
+872,batch_3/IMG_5066.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066377524.jpg
+873,batch_3/IMG_5067.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855823101.jpg
+874,batch_3/IMG_5068.JPG,3264,2448,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47855823771.jpg
+875,batch_4/000032.JPG,2448,3264,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939797665.jpg
+876,batch_4/000067.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978762598.jpg
+877,batch_4/000066.JPG,3264,2448,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803873092.jpg
+878,batch_4/000000.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939799005.jpg
+879,batch_4/000002.JPG,2448,3264,7.99027,15,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066625094.jpg
+880,batch_4/000003.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911954707.jpg
+881,batch_4/000004.JPG,3264,2448,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803876032.jpg
+882,batch_4/000005.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803876532.jpg
+883,batch_4/000006.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978766838.jpg
+884,batch_4/000007.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889455503.jpg
+885,batch_4/000008.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889456293.jpg
+886,batch_4/000009.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889457013.jpg
+887,batch_4/000010.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856074981.jpg
+888,batch_4/000011.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978770438.jpg
+889,batch_4/000012.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889459383.jpg
+890,batch_4/000013.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856078131.jpg
+891,batch_4/000014.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889460883.jpg
+892,batch_4/000015.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889461533.jpg
+893,batch_4/000016.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803886382.jpg
+894,batch_4/000018.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856081041.jpg
+895,batch_4/000019.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803887772.jpg
+896,batch_4/000020.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939814465.jpg
+897,batch_4/000021.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856083241.jpg
+898,batch_4/000022.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066634034.jpg
+899,batch_4/000023.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803892332.jpg
+900,batch_4/000025.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889465533.jpg
+901,batch_4/000026.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803894072.jpg
+902,batch_4/000027.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939819165.jpg
+903,batch_4/000028.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889467093.jpg
+904,batch_4/000029.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066635224.jpg
+905,batch_4/000031.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803897082.jpg
+906,batch_4/000034.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803897382.jpg
+907,batch_4/000035.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978783508.jpg
+908,batch_4/000036.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889468983.jpg
+909,batch_4/000037.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889470063.jpg
+910,batch_4/000039.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803899312.jpg
+911,batch_4/000040.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889471933.jpg
+912,batch_4/000041.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978787268.jpg
+913,batch_4/000042.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911974187.jpg
+914,batch_4/000043.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066641944.jpg
+915,batch_4/000045.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066643124.jpg
+916,batch_4/000046.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889477613.jpg
+917,batch_4/000047.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066644954.jpg
+918,batch_4/000048.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889479593.jpg
+919,batch_4/000049.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066646504.jpg
+920,batch_4/000050.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066647264.jpg
+921,batch_4/000051.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889482533.jpg
+922,batch_4/000052.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911977467.jpg
+923,batch_4/000053.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889484723.jpg
+924,batch_4/000054.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066650354.jpg
+925,batch_4/000055.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939832265.jpg
+926,batch_4/000056.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889486553.jpg
+927,batch_4/000057.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939833575.jpg
+928,batch_4/000058.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889487943.jpg
+929,batch_4/000059.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856096221.jpg
+930,batch_4/000060.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803907022.jpg
+931,batch_4/000061.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803907242.jpg
+932,batch_4/000062.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889490713.jpg
+933,batch_4/000063.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978803298.jpg
+934,batch_4/000064.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978804488.jpg
+935,batch_4/000065.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889493183.jpg
+936,batch_4/000068.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911983837.jpg
+937,batch_4/000069.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911984517.jpg
+938,batch_4/000070.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939838965.jpg
+939,batch_4/000071.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978806938.jpg
+940,batch_4/000072.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889496153.jpg
+941,batch_4/000073.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978808168.jpg
+942,batch_4/000074.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978809298.jpg
+943,batch_4/000076.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856104631.jpg
+944,batch_4/000077.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889498363.jpg
+945,batch_4/000079.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889498863.jpg
+946,batch_4/000080.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978812298.jpg
+947,batch_4/000081.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889499713.jpg
+948,batch_4/000082.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978814128.jpg
+949,batch_4/000083.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803916682.jpg
+950,batch_4/000084.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978816018.jpg
+951,batch_4/000085.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939847035.jpg
+952,batch_4/000086.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911988857.jpg
+953,batch_4/000087.JPG,3264,2448,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978817518.jpg
+954,batch_4/000088.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803919102.jpg
+955,batch_4/000089.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939849795.jpg
+956,batch_4/000090.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978819018.jpg
+957,batch_4/000092.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911993737.jpg
+958,batch_4/000093.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939852565.jpg
+959,batch_4/000094.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856113491.jpg
+960,batch_4/000095.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978821408.jpg
+961,batch_4/000096.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856114101.jpg
+962,batch_4/000097.JPG,2448,3264,7.99027,8,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939854725.jpg
+963,batch_4/000098.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32911997887.jpg
+964,batch_5/000071.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889529623.jpg
+965,batch_5/000072.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978843678.jpg
+966,batch_5/000073.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912014107.jpg
+967,batch_5/000074.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889532723.jpg
+968,batch_5/000075.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978845968.jpg
+969,batch_5/000076.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978847108.jpg
+970,batch_5/000119.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912017357.jpg
+971,batch_5/000079.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066690164.jpg
+972,batch_5/000081.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889536613.jpg
+973,batch_5/000082.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978850548.jpg
+974,batch_5/000083.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912019897.jpg
+975,batch_5/000084.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912020297.jpg
+976,batch_5/000085.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912020677.jpg
+977,batch_5/000086.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889540273.jpg
+978,batch_5/000087.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856152421.jpg
+979,batch_5/000088.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978854668.jpg
+980,batch_5/000089.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912023027.jpg
+981,batch_5/000090.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978856048.jpg
+982,batch_5/000091.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939880475.jpg
+983,batch_5/000092.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939881055.jpg
+984,batch_5/000093.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939881895.jpg
+985,batch_5/000094.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978858348.jpg
+986,batch_5/000095.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978858548.jpg
+987,batch_5/000096.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066694544.jpg
+988,batch_5/000097.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856154751.jpg
+989,batch_5/000098.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939882895.jpg
+990,batch_5/000099.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889548653.jpg
+991,batch_5/000100.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978858968.jpg
+992,batch_5/000062.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912026897.jpg
+993,batch_5/000063.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889551513.jpg
+994,batch_5/000064.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066698454.jpg
+995,batch_5/000066.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939886025.jpg
+996,batch_5/000067.JPG,2448,3264,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803952762.jpg
+997,batch_5/000068.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978859878.jpg
+998,batch_5/000069.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978860278.jpg
+999,batch_5/000070.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803953922.jpg
+1000,batch_5/000101.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803954422.jpg
+1001,batch_5/000102.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889560513.jpg
+1002,batch_5/000103.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066704844.jpg
+1003,batch_5/000104.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889561193.jpg
+1004,batch_5/000105.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939890815.jpg
+1005,batch_5/000106.JPG,3264,2448,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889561913.jpg
+1006,batch_5/000107.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978863308.jpg
+1007,batch_5/000108.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066706694.jpg
+1008,batch_5/000120.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803956702.jpg
+1009,batch_5/000110.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889564153.jpg
+1010,batch_5/000111.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978864988.jpg
+1011,batch_5/000112.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978865458.jpg
+1012,batch_5/000113.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889565903.jpg
+1013,batch_5/000114.JPG,2448,3264,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939894765.jpg
+1014,batch_5/000115.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856167961.jpg
+1015,batch_5/000116.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889567233.jpg
+1016,batch_5/000117.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939897105.jpg
+1017,batch_5/000118.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856169161.jpg
+1018,batch_5/000000.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978867448.jpg
+1019,batch_5/000001.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939898895.jpg
+1020,batch_5/000002.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803959742.jpg
+1021,batch_5/000004.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939901135.jpg
+1022,batch_5/000005.JPG,3264,2448,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889570153.jpg
+1023,batch_5/000006.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856171891.jpg
+1024,batch_5/000007.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912036217.jpg
+1025,batch_5/000008.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978870528.jpg
+1026,batch_5/000009.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978871568.jpg
+1027,batch_5/000010.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856175311.jpg
+1028,batch_5/000011.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912037837.jpg
+1029,batch_5/000012.JPG,2448,3264,7.99027,8,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912038327.jpg
+1030,batch_5/000013.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978875618.jpg
+1031,batch_5/000014.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889571993.jpg
+1032,batch_5/000015.JPG,2448,3264,7.99027,14,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856178921.jpg
+1033,batch_5/000016.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978879488.jpg
+1034,batch_5/000017.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978880738.jpg
+1035,batch_5/000018.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803968782.jpg
+1036,batch_5/000019.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803969562.jpg
+1037,batch_5/000020.JPG,2448,3264,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803970522.jpg
+1038,batch_5/000021.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803971762.jpg
+1039,batch_5/000022.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066721294.jpg
+1040,batch_5/000023.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803973502.jpg
+1041,batch_5/000024.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912047857.jpg
+1042,batch_5/000025.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912048767.jpg
+1043,batch_5/000026.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912049917.jpg
+1044,batch_5/000027.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939913575.jpg
+1045,batch_5/000028.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939914075.jpg
+1046,batch_5/000029.JPG,2448,3264,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912051967.jpg
+1047,batch_5/000030.JPG,2448,3264,7.99027,17,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939915655.jpg
+1048,batch_5/000031.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803979812.jpg
+1049,batch_5/000033.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803980842.jpg
+1050,batch_5/000034.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978890418.jpg
+1051,batch_5/000035.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912055617.jpg
+1052,batch_5/000036.JPG,2448,3264,7.99027,8,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912056417.jpg
+1053,batch_5/000037.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978892848.jpg
+1054,batch_5/000038.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066733514.jpg
+1055,batch_5/000039.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066734734.jpg
+1056,batch_5/000040.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856193371.jpg
+1057,batch_5/000041.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939922555.jpg
+1058,batch_5/000042.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066737454.jpg
+1059,batch_5/000043.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803989582.jpg
+1060,batch_5/000045.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066740174.jpg
+1061,batch_5/000046.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939925425.jpg
+1062,batch_5/000047.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066741634.jpg
+1063,batch_5/000048.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856199371.jpg
+1064,batch_5/000049.JPG,2448,3264,7.99027,13,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978899298.jpg
+1065,batch_5/000050.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066742954.jpg
+1066,batch_5/000051.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856201821.jpg
+1067,batch_5/000052.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978900708.jpg
+1068,batch_5/000054.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47803997932.jpg
+1069,batch_5/000055.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856204461.jpg
+1070,batch_5/000056.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066745174.jpg
+1071,batch_5/000057.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066746044.jpg
+1072,batch_5/000058.JPG,2448,3264,7.99027,9,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939934105.jpg
+1073,batch_5/000059.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939935055.jpg
+1074,batch_5/000060.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912071607.jpg
+1075,batch_5/000061.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889596053.jpg
+1076,batch_6/000052.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978912708.jpg
+1077,batch_6/000104.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889605713.jpg
+1078,batch_6/000103.JPG,3264,2448,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066763314.jpg
+1079,batch_6/000102.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912089707.jpg
+1080,batch_6/000101.JPG,2624,1968,5.16403,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939955465.jpg
+1081,batch_6/000100.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978915118.jpg
+1082,batch_6/000099.JPG,2624,1968,5.16403,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856222401.jpg
+1083,batch_6/000098.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066765964.jpg
+1084,batch_6/000097.JPG,3680,2760,10.1568,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856223821.jpg
+1085,batch_6/000096.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939957695.jpg
+1086,batch_6/000095.JPG,2624,1968,5.16403,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066767654.jpg
+1087,batch_6/000094.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066768204.jpg
+1088,batch_6/000093.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889609553.jpg
+1089,batch_6/000092.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939959885.jpg
+1090,batch_6/000091.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889609983.jpg
+1091,batch_6/000090.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912095787.jpg
+1092,batch_6/000089.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804018642.jpg
+1093,batch_6/000088.JPG,3644,2337,8.51603,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978921268.jpg
+1094,batch_6/000087.JPG,2624,1968,5.16403,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912097377.jpg
+1095,batch_6/000086.JPG,2624,1968,5.16403,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978922018.jpg
+1096,batch_6/000085.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856229231.jpg
+1097,batch_6/000083.JPG,2867,2756,7.90145,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912098647.jpg
+1098,batch_6/000082.JPG,3680,2760,10.1568,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939963045.jpg
+1099,batch_6/000080.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939963335.jpg
+1100,batch_6/000079.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889612323.jpg
+1101,batch_6/000078.JPG,2624,1968,5.16403,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066774434.jpg
+1102,batch_6/000077.JPG,3680,2760,10.1568,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912101117.jpg
+1103,batch_6/000076.JPG,2275,3235,7.35963,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856232351.jpg
+1104,batch_6/000075.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912101467.jpg
+1105,batch_6/000074.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939966745.jpg
+1106,batch_6/000073.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939967325.jpg
+1107,batch_6/000072.JPG,2448,3264,7.99027,90,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889614263.jpg
+1108,batch_6/000071.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912103027.jpg
+1109,batch_6/000070.JPG,2624,1968,5.16403,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804024302.jpg
+1110,batch_6/000069.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889615643.jpg
+1111,batch_6/000068.JPG,3264,2448,7.99027,9,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804024642.jpg
+1112,batch_6/000066.JPG,3264,2448,7.99027,30,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912104407.jpg
+1113,batch_6/000065.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066779864.jpg
+1114,batch_6/000064.JPG,2624,1968,5.16403,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939973065.jpg
+1115,batch_6/000063.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889616813.jpg
+1116,batch_6/000062.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889616963.jpg
+1117,batch_6/000061.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912105857.jpg
+1118,batch_6/000060.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856242471.jpg
+1119,batch_6/000059.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066782704.jpg
+1120,batch_6/000058.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978931598.jpg
+1121,batch_6/000056.JPG,3264,2448,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066783694.jpg
+1122,batch_6/000055.JPG,3264,2448,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066784304.jpg
+1123,batch_6/000057.JPG,3264,2448,7.99027,20,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912110127.jpg
+1124,batch_6/000054.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912110487.jpg
+1125,batch_6/000053.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889621093.jpg
+1126,batch_6/000000.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912111927.jpg
+1127,batch_6/000051.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912112857.jpg
+1128,batch_6/000050.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066787524.jpg
+1129,batch_6/000049.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804027952.jpg
+1130,batch_6/000048.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804028482.jpg
+1131,batch_6/000047.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066789274.jpg
+1132,batch_6/000046.JPG,2448,3264,7.99027,18,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912117297.jpg
+1133,batch_6/000045.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066790184.jpg
+1134,batch_6/000043.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939979195.jpg
+1135,batch_6/000042.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856251511.jpg
+1136,batch_6/000041.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066791774.jpg
+1137,batch_6/000040.JPG,3680,2760,10.1568,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912121107.jpg
+1138,batch_6/000039.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804031902.jpg
+1139,batch_6/000038.JPG,2624,1968,5.16403,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889627853.jpg
+1140,batch_6/000037.JPG,2624,1968,5.16403,12,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912123087.jpg
+1141,batch_6/000036.JPG,2624,1968,5.16403,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889628343.jpg
+1142,batch_6/000035.JPG,2448,3264,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856253311.jpg
+1143,batch_6/000034.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939984435.jpg
+1144,batch_6/000033.JPG,2624,1968,5.16403,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066795234.jpg
+1145,batch_6/000032.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856254581.jpg
+1146,batch_6/000031.JPG,2448,3264,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066796004.jpg
+1147,batch_6/000029.JPG,3680,2760,10.1568,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804035482.jpg
+1148,batch_6/000028.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939986275.jpg
+1149,batch_6/000027.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912127567.jpg
+1150,batch_6/000026.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066799004.jpg
+1151,batch_6/000025.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889633543.jpg
+1152,batch_6/000024.JPG,2624,1968,5.16403,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856258921.jpg
+1153,batch_6/000023.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804038142.jpg
+1154,batch_6/000022.JPG,2448,3264,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066800644.jpg
+1155,batch_6/000021.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804038842.jpg
+1156,batch_6/000020.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889635963.jpg
+1157,batch_6/000019.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804039552.jpg
+1158,batch_6/000018.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066802814.jpg
+1159,batch_6/000017.JPG,2448,3264,7.99027,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939990835.jpg
+1160,batch_6/000015.JPG,2815,2195,6.17892,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889638173.jpg
+1161,batch_6/000014.JPG,2448,3264,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066804614.jpg
+1162,batch_6/000013.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912131367.jpg
+1163,batch_6/000011.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978954158.jpg
+1164,batch_6/000010.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978955328.jpg
+1165,batch_6/000009.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066807424.jpg
+1166,batch_6/000008.JPG,2624,1968,5.16403,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939995575.jpg
+1167,batch_6/000007.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939995835.jpg
+1168,batch_6/000006.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46939996455.jpg
+1169,batch_6/000005.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912132277.jpg
+1170,batch_6/000003.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856270291.jpg
+1171,batch_6/000002.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856271681.jpg
+1172,batch_6/000001.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978961128.jpg
+1173,batch_7/000000.JPG,6000,4000,24.0,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889652193.jpg
+1174,batch_7/000001.JPG,6000,4000,24.0,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940011655.jpg
+1175,batch_7/000002.JPG,6000,4000,24.0,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804052832.jpg
+1176,batch_7/000003.JPG,6000,4000,24.0,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889654633.jpg
+1177,batch_7/000004.JPG,6000,4000,24.0,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856286691.jpg
+1178,batch_7/000005.JPG,6000,4000,24.0,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804053462.jpg
+1179,batch_7/000006.JPG,6000,4000,24.0,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940016965.jpg
+1180,batch_7/000008.JPG,6000,4000,24.0,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066829914.jpg
+1181,batch_7/000010.JPG,6000,4000,24.0,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912148117.jpg
+1182,batch_7/000011.JPG,6000,4000,24.0,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912148517.jpg
+1183,batch_7/000012.JPG,6000,4000,24.0,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856290731.jpg
+1184,batch_7/000013.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856291101.jpg
+1185,batch_7/000014.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889661293.jpg
+1186,batch_7/000015.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940022135.jpg
+1187,batch_7/000016.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912149767.jpg
+1188,batch_7/000017.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940024775.jpg
+1189,batch_7/000018.JPG,3264,2448,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940025455.jpg
+1190,batch_7/000019.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804057702.jpg
+1191,batch_7/000020.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912151417.jpg
+1192,batch_7/000021.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889663323.jpg
+1193,batch_7/000022.JPG,3264,2448,7.99027,13,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066834024.jpg
+1194,batch_7/000023.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940028735.jpg
+1195,batch_7/000024.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066835024.jpg
+1196,batch_7/000025.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889664623.jpg
+1197,batch_7/000029.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066835484.jpg
+1198,batch_7/000030.JPG,960,1280,1.2288,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940032185.jpg
+1199,batch_7/000031.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889665973.jpg
+1200,batch_7/000033.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940033065.jpg
+1201,batch_7/000034.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889667643.jpg
+1202,batch_7/000035.JPG,3264,2448,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978983968.jpg
+1203,batch_7/000036.JPG,3264,2448,7.99027,8,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889669113.jpg
+1204,batch_7/000037.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856299771.jpg
+1205,batch_7/000038.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889670973.jpg
+1206,batch_7/000039.JPG,2448,3264,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066840034.jpg
+1207,batch_7/000042.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804066252.jpg
+1208,batch_7/000043.JPG,2448,3264,7.99027,11,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804066862.jpg
+1209,batch_7/000044.JPG,2448,3264,7.99027,8,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804067422.jpg
+1210,batch_7/000045.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912159597.jpg
+1211,batch_7/000047.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066843964.jpg
+1212,batch_7/000048.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912161537.jpg
+1213,batch_7/000049.JPG,2448,3264,7.99027,24,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889679993.jpg
+1214,batch_7/000050.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912163517.jpg
+1215,batch_7/000051.JPG,2448,3264,7.99027,9,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066847104.jpg
+1216,batch_7/000052.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912165427.jpg
+1217,batch_7/000053.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856308751.jpg
+1218,batch_7/000054.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856309151.jpg
+1219,batch_7/000055.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889686743.jpg
+1220,batch_7/000056.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889687973.jpg
+1221,batch_7/000057.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940043775.jpg
+1222,batch_7/000058.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33978994858.jpg
+1223,batch_7/000060.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066851724.jpg
+1224,batch_7/000062.JPG,2448,3264,7.99027,12,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912172357.jpg
+1225,batch_7/000063.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889691843.jpg
+1226,batch_7/000064.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804074052.jpg
+1227,batch_7/000065.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940047855.jpg
+1228,batch_7/000066.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912174767.jpg
+1229,batch_7/000067.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889692753.jpg
+1230,batch_7/000068.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804075752.jpg
+1231,batch_7/000069.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912176267.jpg
+1232,batch_7/000070.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979000668.jpg
+1233,batch_7/000071.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912177517.jpg
+1234,batch_7/000072.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979002788.jpg
+1235,batch_7/000073.JPG,2448,3264,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804078612.jpg
+1236,batch_7/000075.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856319211.jpg
+1237,batch_7/000076.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940053915.jpg
+1238,batch_7/000077.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804079742.jpg
+1239,batch_7/000078.JPG,2448,3264,7.99027,20,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912184137.jpg
+1240,batch_7/000079.JPG,2448,3264,7.99027,10,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912184997.jpg
+1241,batch_7/000080.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856326681.jpg
+1242,batch_7/000081.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912186627.jpg
+1243,batch_7/000082.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912187717.jpg
+1244,batch_7/000083.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912188217.jpg
+1245,batch_7/000084.JPG,2448,2448,5.9927,6,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066863934.jpg
+1246,batch_7/000085.JPG,2448,3264,7.99027,20,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066864244.jpg
+1247,batch_7/000086.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912192167.jpg
+1248,batch_7/000087.JPG,3264,2448,7.99027,10,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856331951.jpg
+1249,batch_7/000088.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066865824.jpg
+1250,batch_7/000089.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066866604.jpg
+1251,batch_7/000090.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889714083.jpg
+1252,batch_7/000091.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940062245.jpg
+1253,batch_7/000092.JPG,3264,2448,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912196167.jpg
+1254,batch_7/000093.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979021108.jpg
+1255,batch_7/000094.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856339951.jpg
+1256,batch_7/000095.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066870424.jpg
+1257,batch_7/000096.JPG,2448,2448,5.9927,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940063375.jpg
+1258,batch_7/000097.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856343241.jpg
+1259,batch_7/000098.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940064055.jpg
+1260,batch_7/000100.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889722163.jpg
+1261,batch_7/000101.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940065025.jpg
+1262,batch_7/000102.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940065505.jpg
+1263,batch_7/000103.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979027118.jpg
+1264,batch_7/000104.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979027518.jpg
+1265,batch_7/000106.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856346941.jpg
+1266,batch_7/000107.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066874734.jpg
+1267,batch_7/000108.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066875204.jpg
+1268,batch_7/000109.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940068675.jpg
+1269,batch_7/000110.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856348611.jpg
+1270,batch_7/000111.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979029898.jpg
+1271,batch_7/000112.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856349841.jpg
+1272,batch_7/000113.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940071105.jpg
+1273,batch_7/000114.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066877034.jpg
+1274,batch_7/000115.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940072385.jpg
+1275,batch_7/000117.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979031948.jpg
+1276,batch_7/000118.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940073945.jpg
+1277,batch_7/000119.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940074445.jpg
+1278,batch_7/000120.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889725543.jpg
+1279,batch_7/000121.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940075445.jpg
+1280,batch_7/000122.JPG,3264,2448,7.99027,7,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856354081.jpg
+1281,batch_7/000123.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979034868.jpg
+1282,batch_7/000124.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979035628.jpg
+1283,batch_7/000125.JPG,3264,2448,7.99027,5,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940077595.jpg
+1284,batch_7/000126.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066879264.jpg
+1285,batch_7/000127.JPG,2448,3264,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979037178.jpg
+1286,batch_7/000128.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47066879704.jpg
+1287,batch_7/000129.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912209527.jpg
+1288,batch_7/000131.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/46940079905.jpg
+1289,batch_7/000132.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/40889729373.jpg
+1290,batch_7/000133.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856358351.jpg
+1291,batch_7/000134.JPG,3264,2448,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856358721.jpg
+1292,batch_7/000135.JPG,3264,2448,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979041238.jpg
+1293,batch_7/000136.JPG,3264,2448,7.99027,3,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47804098422.jpg
+1294,batch_7/000137.JPG,3264,2448,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/32912213647.jpg
+1295,batch_7/000138.JPG,2448,3264,7.99027,4,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979041948.jpg
+1296,batch_7/000139.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979042658.jpg
+1297,batch_7/000140.JPG,2448,3264,7.99027,2,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/33979043378.jpg
+1298,batch_7/000141.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856361391.jpg
+1299,batch_7/000142.JPG,2448,3264,7.99027,1,CC BY 4.0 (TACO default),https://img.tacodataset.org/img/47856362051.jpg
+1300,batch_8/000000.jpg,3264,2448,7.99027,3,CC,https://img.tacodataset.org/img/47086443184.jpg
+1301,batch_8/000001.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/46959585555.jpg
+1302,batch_8/000002.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/33998561718.jpg
+1303,batch_8/000003.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/32931623567.jpg
+1304,batch_8/000004.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/32931539467.jpg
+1305,batch_8/000005.jpg,6000,4000,24.0,2,CC,https://img.tacodataset.org/img/46958400482.jpg
+1306,batch_8/000006.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/33134854578.jpg
+1307,batch_8/000007.jpg,2448,3264,7.99027,7,CC,https://img.tacodataset.org/img/31761220157.jpg
+1308,batch_8/000008.jpg,2448,3264,7.99027,7,CC,https://img.tacodataset.org/img/48323686032.jpg
+1309,batch_8/000009.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48323565261.jpg
+1310,batch_8/000010.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48323686252.jpg
+1311,batch_8/000011.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48323685157.jpg
+1312,batch_8/000012.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48323564886.jpg
+1313,batch_8/000013.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48323564206.jpg
+1314,batch_8/000014.jpg,3264,2448,7.99027,25,CC,https://img.tacodataset.org/img/48359667181.jpg
+1315,batch_8/000015.jpg,3264,2448,7.99027,3,CC,https://img.tacodataset.org/img/48359206077.jpg
+1316,batch_8/000016.jpg,2448,3264,7.99027,4,CC,https://img.tacodataset.org/img/48359071261.jpg
+1317,batch_8/000017.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48359070931.jpg
+1318,batch_8/000018.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48359205447.jpg
+1319,batch_8/000019.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48603732487.jpg
+1320,batch_8/000020.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48603595451.jpg
+1321,batch_8/000021.jpg,3264,2448,7.99027,54,CC,https://img.tacodataset.org/img/48603732432.jpg
+1322,batch_8/000022.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48603595021.jpg
+1323,batch_8/000023.jpg,3264,2448,7.99027,17,CC,https://img.tacodataset.org/img/48603731832.jpg
+1324,batch_8/000024.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48580516777.jpg
+1325,batch_8/000025.jpg,2448,3264,7.99027,4,CC,https://img.tacodataset.org/img/48580370966.jpg
+1326,batch_8/000026.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48580516737.jpg
+1327,batch_8/000027.jpg,2448,3264,7.99027,5,CC,https://img.tacodataset.org/img/48580370006.jpg
+1328,batch_8/000028.jpg,2448,3264,7.99027,13,CC,https://img.tacodataset.org/img/48580369926.jpg
+1329,batch_8/000029.jpg,2448,3264,7.99027,8,CC,https://img.tacodataset.org/img/48580369326.jpg
+1330,batch_8/000030.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48580514942.jpg
+1331,batch_8/000031.jpg,2448,3264,7.99027,10,CC,https://img.tacodataset.org/img/48580368601.jpg
+1332,batch_8/000032.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48580513477.jpg
+1333,batch_8/000033.jpg,2448,3264,7.99027,6,CC,https://img.tacodataset.org/img/48580367496.jpg
+1334,batch_8/000034.jpg,2448,3264,7.99027,9,CC,https://img.tacodataset.org/img/48580512617.jpg
+1335,batch_8/000035.jpg,2448,3264,7.99027,10,CC,https://img.tacodataset.org/img/48580511707.jpg
+1336,batch_8/000036.jpg,2448,3264,7.99027,5,CC,https://img.tacodataset.org/img/48580365266.jpg
+1337,batch_8/000037.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48580510502.jpg
+1338,batch_8/000038.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48580510147.jpg
+1339,batch_8/000039.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48580509912.jpg
+1340,batch_8/000040.jpg,2448,3264,7.99027,4,CC,https://img.tacodataset.org/img/48580509712.jpg
+1341,batch_8/000041.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48580509417.jpg
+1342,batch_8/000042.jpg,3264,2448,7.99027,4,CC,https://img.tacodataset.org/img/48580508057.jpg
+1343,batch_8/000043.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48580362116.jpg
+1344,batch_8/000044.jpg,3264,2448,7.99027,7,CC,https://img.tacodataset.org/img/48580360331.jpg
+1345,batch_8/000045.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48580359636.jpg
+1346,batch_8/000046.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48580359461.jpg
+1347,batch_8/000047.jpg,3264,2448,7.99027,3,CC,https://img.tacodataset.org/img/48580359411.jpg
+1348,batch_8/000048.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48580357701.jpg
+1349,batch_8/000049.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48580502787.jpg
+1350,batch_8/000050.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48580502177.jpg
+1351,batch_8/000051.jpg,2448,3264,7.99027,8,CC,https://img.tacodataset.org/img/48580501497.jpg
+1352,batch_8/000052.jpg,3264,2448,7.99027,3,CC,https://img.tacodataset.org/img/48580354861.jpg
+1353,batch_8/000053.jpg,3264,2448,7.99027,22,CC,https://img.tacodataset.org/img/48580353981.jpg
+1354,batch_8/000054.jpg,1280,960,1.2288,6,CC,https://img.tacodataset.org/img/48575542246.jpg
+1355,batch_8/000055.jpg,1280,960,1.2288,6,CC,https://img.tacodataset.org/img/48575538676.jpg
+1356,batch_8/000056.jpg,1200,1600,1.92,2,CC,https://img.tacodataset.org/img/48575477411.jpg
+1357,batch_8/000057.jpg,1200,1600,1.92,2,CC,https://img.tacodataset.org/img/48575477386.jpg
+1358,batch_8/000058.jpg,1200,1600,1.92,2,CC,https://img.tacodataset.org/img/48575628687.jpg
+1359,batch_8/000059.jpg,1200,1600,1.92,2,CC,https://img.tacodataset.org/img/48575477451.jpg
+1360,batch_8/000060.jpg,1200,1600,1.92,1,CC,https://img.tacodataset.org/img/48575628567.jpg
+1361,batch_8/000061.jpg,1200,1600,1.92,3,CC,https://img.tacodataset.org/img/48575477266.jpg
+1362,batch_8/000062.jpg,1200,1600,1.92,1,CC,https://img.tacodataset.org/img/48575477351.jpg
+1363,batch_8/000063.jpg,1200,1600,1.92,1,CC,https://img.tacodataset.org/img/48575477211.jpg
+1364,batch_8/000064.jpg,1200,1600,1.92,3,CC,https://img.tacodataset.org/img/48575477041.jpg
+1365,batch_8/000065.jpg,2448,3264,7.99027,28,CC,https://img.tacodataset.org/img/48497546196.jpg
+1366,batch_8/000066.jpg,2448,3264,7.99027,4,CC,https://img.tacodataset.org/img/48468031581.jpg
+1367,batch_8/000067.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48468178127.jpg
+1368,batch_8/000068.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48468031181.jpg
+1369,batch_8/000069.jpg,3264,2448,7.99027,3,CC,https://img.tacodataset.org/img/48468031166.jpg
+1370,batch_8/000070.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48468030946.jpg
+1371,batch_8/000071.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48468177477.jpg
+1372,batch_8/000072.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48468030271.jpg
+1373,batch_8/000073.jpg,2448,3264,7.99027,14,CC,https://img.tacodataset.org/img/48468030046.jpg
+1374,batch_8/000074.jpg,2268,4032,9.14458,4,CC,https://img.tacodataset.org/img/48421449416.jpg
+1375,batch_8/000075.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421448366.jpg
+1376,batch_8/000076.jpg,2268,4032,9.14458,3,CC,https://img.tacodataset.org/img/48421447316.jpg
+1377,batch_8/000077.jpg,2268,4032,9.14458,3,CC,https://img.tacodataset.org/img/48421596162.jpg
+1378,batch_8/000078.jpg,2268,4032,9.14458,1,CC,https://img.tacodataset.org/img/48421595202.jpg
+1379,batch_8/000079.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421594462.jpg
+1380,batch_8/000080.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421443766.jpg
+1381,batch_8/000081.jpg,2268,4032,9.14458,1,CC,https://img.tacodataset.org/img/48421442866.jpg
+1382,batch_8/000082.jpg,2268,4032,9.14458,1,CC,https://img.tacodataset.org/img/48421592277.jpg
+1383,batch_8/000083.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421442391.jpg
+1384,batch_8/000084.jpg,2268,4032,9.14458,3,CC,https://img.tacodataset.org/img/48421440321.jpg
+1385,batch_8/000085.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421439401.jpg
+1386,batch_8/000086.jpg,2268,4032,9.14458,1,CC,https://img.tacodataset.org/img/48421438401.jpg
+1387,batch_8/000087.jpg,2268,4032,9.14458,1,CC,https://img.tacodataset.org/img/48421586752.jpg
+1388,batch_8/000088.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421434836.jpg
+1389,batch_8/000089.jpg,2268,4032,9.14458,3,CC,https://img.tacodataset.org/img/48421583837.jpg
+1390,batch_8/000090.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421433886.jpg
+1391,batch_8/000091.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421580947.jpg
+1392,batch_8/000092.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421580257.jpg
+1393,batch_8/000093.jpg,2268,4032,9.14458,1,CC,https://img.tacodataset.org/img/48421579647.jpg
+1394,batch_8/000094.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421429561.jpg
+1395,batch_8/000095.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421576012.jpg
+1396,batch_8/000096.jpg,2268,4032,9.14458,1,CC,https://img.tacodataset.org/img/48421426141.jpg
+1397,batch_8/000097.jpg,2268,4032,9.14458,2,CC,https://img.tacodataset.org/img/48421573442.jpg
+1398,batch_8/000098.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48631087622.jpg
+1399,batch_8/000099.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48630584228.jpg
+1400,batch_9/000000.jpg,3264,2448,7.99027,3,CC,https://img.tacodataset.org/img/48630940016.jpg
+1401,batch_9/000001.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48631087367.jpg
+1402,batch_9/000002.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48631087177.jpg
+1403,batch_9/000003.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48631086512.jpg
+1404,batch_9/000004.jpg,3264,2448,7.99027,3,CC,https://img.tacodataset.org/img/48631088062.jpg
+1405,batch_9/000005.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48630584588.jpg
+1406,batch_9/000006.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48631087892.jpg
+1407,batch_9/000007.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48630584528.jpg
+1408,batch_9/000008.jpg,2448,3264,7.99027,13,CC,https://img.tacodataset.org/img/48631087802.jpg
+1409,batch_9/000009.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48631087652.jpg
+1410,batch_9/000010.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48661121653.jpg
+1411,batch_9/000011.jpg,3264,2448,7.99027,4,CC,https://img.tacodataset.org/img/48661121523.jpg
+1412,batch_9/000012.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48661475816.jpg
+1413,batch_9/000013.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48661121463.jpg
+1414,batch_9/000014.jpg,3264,2448,7.99027,4,CC,https://img.tacodataset.org/img/48661623482.jpg
+1415,batch_9/000015.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661623337.jpg
+1416,batch_9/000016.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661120928.jpg
+1417,batch_9/000017.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661475296.jpg
+1418,batch_9/000018.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661120728.jpg
+1419,batch_9/000019.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48661474541.jpg
+1420,batch_9/000020.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661120173.jpg
+1421,batch_9/000021.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661474051.jpg
+1422,batch_9/000022.jpg,3264,2448,7.99027,3,CC,https://img.tacodataset.org/img/48661474066.jpg
+1423,batch_9/000023.jpg,3264,2448,7.99027,4,CC,https://img.tacodataset.org/img/48661119843.jpg
+1424,batch_9/000024.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661621627.jpg
+1425,batch_9/000025.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661621677.jpg
+1426,batch_9/000026.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661620607.jpg
+1427,batch_9/000027.jpg,2448,3264,7.99027,4,CC,https://img.tacodataset.org/img/48661118368.jpg
+1428,batch_9/000028.jpg,2448,3264,7.99027,9,CC,https://img.tacodataset.org/img/48661472601.jpg
+1429,batch_9/000029.jpg,2448,3264,7.99027,7,CC,https://img.tacodataset.org/img/48661472556.jpg
+1430,batch_9/000030.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661472181.jpg
+1431,batch_9/000031.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661117953.jpg
+1432,batch_9/000032.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661112023.jpg
+1433,batch_9/000033.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661466251.jpg
+1434,batch_9/000034.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661111858.jpg
+1435,batch_9/000035.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661466086.jpg
+1436,batch_9/000036.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661613027.jpg
+1437,batch_9/000037.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661464666.jpg
+1438,batch_9/000038.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661612797.jpg
+1439,batch_9/000039.jpg,2448,3264,7.99027,4,CC,https://img.tacodataset.org/img/48661109873.jpg
+1440,batch_9/000040.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661463921.jpg
+1441,batch_9/000041.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661463696.jpg
+1442,batch_9/000042.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661463441.jpg
+1443,batch_9/000043.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661109043.jpg
+1444,batch_9/000044.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661610782.jpg
+1445,batch_9/000045.jpg,2448,3264,7.99027,1,CC,https://img.tacodataset.org/img/48661462046.jpg
+1446,batch_9/000046.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661610292.jpg
+1447,batch_9/000047.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661107683.jpg
+1448,batch_9/000048.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661609897.jpg
+1449,batch_9/000049.jpg,3264,2448,7.99027,1,CC,https://img.tacodataset.org/img/48661106913.jpg
+1450,batch_9/000050.jpg,3264,2448,7.99027,4,CC,https://img.tacodataset.org/img/48661293747.jpg
+1451,batch_9/000051.jpg,3264,2448,7.99027,4,CC,https://img.tacodataset.org/img/48660791883.jpg
+1452,batch_9/000052.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48661146636.jpg
+1453,batch_9/000053.jpg,3264,2448,7.99027,12,CC,https://img.tacodataset.org/img/48661146641.jpg
+1454,batch_9/000054.jpg,3264,2448,7.99027,9,CC,https://img.tacodataset.org/img/48661293662.jpg
+1455,batch_9/000055.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48661293702.jpg
+1456,batch_9/000056.jpg,2448,3264,7.99027,4,CC,https://img.tacodataset.org/img/48661146561.jpg
+1457,batch_9/000057.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48661146521.jpg
+1458,batch_9/000058.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661146486.jpg
+1459,batch_9/000059.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48661146411.jpg
+1460,batch_9/000060.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48661293432.jpg
+1461,batch_9/000061.jpg,2448,3264,7.99027,6,CC,https://img.tacodataset.org/img/48661145926.jpg
+1462,batch_9/000062.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48660791058.jpg
+1463,batch_9/000063.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48661145516.jpg
+1464,batch_9/000064.jpg,3264,2448,7.99027,2,CC,https://img.tacodataset.org/img/48661292292.jpg
+1465,batch_9/000065.jpg,2448,3264,7.99027,3,CC,https://img.tacodataset.org/img/48660790128.jpg
+1466,batch_9/000066.jpg,2448,3264,7.99027,2,CC,https://img.tacodataset.org/img/48660789403.jpg
+1467,batch_9/000067.jpg,1824,4000,7.296,4,CC,https://img.tacodataset.org/img/48701177861.jpg
+1468,batch_9/000068.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48700840063.jpg
+1469,batch_9/000069.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48700838798.jpg
+1470,batch_9/000070.jpg,1824,4000,7.296,6,CC,https://img.tacodataset.org/img/48701346187.jpg
+1471,batch_9/000071.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48701175011.jpg
+1472,batch_9/000072.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48701345227.jpg
+1473,batch_9/000073.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48700836778.jpg
+1474,batch_9/000074.jpg,1824,4000,7.296,4,CC,https://img.tacodataset.org/img/48701344242.jpg
+1475,batch_9/000075.jpg,1824,4000,7.296,4,CC,https://img.tacodataset.org/img/48700836023.jpg
+1476,batch_9/000076.jpg,4000,1824,7.296,2,CC,https://img.tacodataset.org/img/48701343067.jpg
+1477,batch_9/000077.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48701326172.jpg
+1478,batch_9/000078.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48701155661.jpg
+1479,batch_9/000079.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48700818638.jpg
+1480,batch_9/000080.jpg,1824,4000,7.296,15,CC,https://img.tacodataset.org/img/48701155311.jpg
+1481,batch_9/000081.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48700818213.jpg
+1482,batch_9/000082.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48701154906.jpg
+1483,batch_9/000083.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48700817128.jpg
+1484,batch_9/000084.jpg,1824,4000,7.296,11,CC,https://img.tacodataset.org/img/48700816643.jpg
+1485,batch_9/000085.jpg,4000,1824,7.296,5,CC,https://img.tacodataset.org/img/48700815863.jpg
+1486,batch_9/000086.jpg,1824,4000,7.296,9,CC,https://img.tacodataset.org/img/48700815618.jpg
+1487,batch_9/000087.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48701322747.jpg
+1488,batch_9/000088.jpg,1824,4000,7.296,10,CC,https://img.tacodataset.org/img/48701151906.jpg
+1489,batch_9/000089.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48701321702.jpg
+1490,batch_9/000090.jpg,1824,4000,7.296,5,CC,https://img.tacodataset.org/img/48701150606.jpg
+1491,batch_9/000091.jpg,4000,1824,7.296,1,CC,https://img.tacodataset.org/img/48701320722.jpg
+1492,batch_9/000092.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48701320322.jpg
+1493,batch_9/000093.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48701320137.jpg
+1494,batch_9/000094.jpg,4000,1824,7.296,3,CC,https://img.tacodataset.org/img/48701149411.jpg
+1495,batch_9/000095.jpg,1824,4000,7.296,9,CC,https://img.tacodataset.org/img/48701319937.jpg
+1496,batch_9/000096.jpg,1824,4000,7.296,1,CC,https://img.tacodataset.org/img/48701319357.jpg
+1497,batch_9/000097.jpg,4000,1824,7.296,3,CC,https://img.tacodataset.org/img/48694319577.jpg
+1498,batch_9/000098.jpg,1824,4000,7.296,2,CC,https://img.tacodataset.org/img/48693804538.jpg
+1499,batch_9/000099.jpg,1824,4000,7.296,3,CC,https://img.tacodataset.org/img/48701147541.jpg

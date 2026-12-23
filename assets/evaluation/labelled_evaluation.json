@@ -1,0 +1,94 @@
+{
+  "generated_utc": "2026-12-16T15:44:35.879513+00:00",
+  "model": "FathomNet trash-detector / trash_mbari_09072023_640imgsz_50epochs_yolov8.pt",
+  "device": "cpu",
+  "confidence_threshold": 0.25,
+  "nms_iou_threshold": 0.7,
+  "match_iou_threshold": 0.5,
+  "class_mapping": "All non-crowd TACO litter boxes are ground-truth waste; only FathomNet's exact trash label is a waste prediction.",
+  "sample_limitations": "Four deterministic resolution-quantile TACO samples. This is a tiny, non-representative evaluation, not a full-dataset benchmark or a marine-animal evaluation. The FathomNet model card lists TACO among its training sources, so these samples may overlap model training data and cannot measure independent generalisation.",
+  "totals": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 5
+  },
+  "micro_precision": 0.8,
+  "micro_recall": 0.4444444444444444,
+  "map50": null,
+  "map50_95": null,
+  "map_note": "mAP is not reported for this tiny non-representative sample. Precision/recall are limited to the fixed threshold and four labelled images.",
+  "images": [
+    {
+      "image_id": 71,
+      "file_name": "batch_1/000093.JPG",
+      "source_url": "https://img.tacodataset.org/thumb/47066085544_640.jpg",
+      "processed_size": [
+        480,
+        640
+      ],
+      "ground_truth_boxes": 1,
+      "predicted_trash_boxes": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "inference_ms": 3376.2335000028543,
+      "comparison": "taco_71_comparison.jpg"
+    },
+    {
+      "image_id": 948,
+      "file_name": "batch_4/000082.JPG",
+      "source_url": "https://img.tacodataset.org/thumb/33978814128_640.jpg",
+      "processed_size": [
+        640,
+        480
+      ],
+      "ground_truth_boxes": 2,
+      "predicted_trash_boxes": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.5,
+      "recall": 0.5,
+      "inference_ms": 7522.052200001781,
+      "comparison": "taco_948_comparison.jpg"
+    },
+    {
+      "image_id": 1285,
+      "file_name": "batch_7/000127.JPG",
+      "source_url": "https://img.tacodataset.org/thumb/33979037178_640.jpg",
+      "processed_size": [
+        480,
+        640
+      ],
+      "ground_truth_boxes": 3,
+      "predicted_trash_boxes": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "inference_ms": 7423.078899999382,
+      "comparison": "taco_1285_comparison.jpg"
+    },
+    {
+      "image_id": 568,
+      "file_name": "batch_14/000067.jpg",
+      "source_url": "https://olm-s3.s3.eu-west-1.amazonaws.com/700/IBLxkjsO24AGpFzO7iVh1q8Ky8phCTu50gSZWSqO.jpeg",
+      "processed_size": [
+        3024,
+        4032
+      ],
+      "ground_truth_boxes": 3,
+      "predicted_trash_boxes": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "inference_ms": 7450.773000000481,
+      "comparison": "taco_568_comparison.jpg"
+    }
+  ]
+}

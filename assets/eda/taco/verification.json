@@ -1,0 +1,12 @@
+{
+  "image_ids_unique": true,
+  "annotation_id_audit_complete": true,
+  "category_ids_unique": true,
+  "annotations_reference_valid_images": true,
+  "annotations_reference_valid_categories": true,
+  "class_counts_sum_matches": true,
+  "image_annotation_counts_match": true,
+  "resolution_counts_match": true,
+  "resolutions_positive": true,
+  "class_csv_total_matches": true
+}

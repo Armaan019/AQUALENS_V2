@@ -1,0 +1,5 @@
+image_id,file_name,source_url,processed_size,ground_truth_boxes,predicted_trash_boxes,tp,fp,fn,precision,recall,inference_ms,comparison
+71,batch_1/000093.JPG,https://img.tacodataset.org/thumb/47066085544_640.jpg,"[480, 640]",1,1,1,0,0,1.0,1.0,3376.2335000028543,taco_71_comparison.jpg
+948,batch_4/000082.JPG,https://img.tacodataset.org/thumb/33978814128_640.jpg,"[640, 480]",2,2,1,1,1,0.5,0.5,7522.052200001781,taco_948_comparison.jpg
+1285,batch_7/000127.JPG,https://img.tacodataset.org/thumb/33979037178_640.jpg,"[480, 640]",3,1,1,0,2,1.0,0.3333333333333333,7423.078899999382,taco_1285_comparison.jpg
+568,batch_14/000067.jpg,https://olm-s3.s3.eu-west-1.amazonaws.com/700/IBLxkjsO24AGpFzO7iVh1q8Ky8phCTu50gSZWSqO.jpeg,"[3024, 4032]",3,1,1,0,2,1.0,0.3333333333333333,7450.773000000481,taco_568_comparison.jpg

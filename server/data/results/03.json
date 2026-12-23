@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "project": "AQUALENS \u2014 AI Marine Waste Detection and Monitoring System",
+  "generated_utc": "2026-12-16T15:23:05.136718+00:00",
+  "model": {
+    "name": "FathomNet Marine Trash Detector",
+    "checkpoint": "trash_mbari_09072023_640imgsz_50epochs_yolov8.pt",
+    "source": "https://huggingface.co/FathomNet/trash-detector",
+    "license": "CC BY 4.0 (model card)"
+  },
+  "runtime": {
+    "selected_device": "cuda",
+    "fallback_reason": null,
+    "inference_ms": 101.21640000215848
+  },
+  "image": {
+    "filename": "ocean_no_visible_trash.jpg",
+    "original_format": "JPEG",
+    "original_size": [
+      1280,
+      960
+    ],
+    "processed_size": [
+      1280,
+      960
+    ],
+    "file_bytes": 383502,
+    "resized": false,
+    "quality_heuristics": {
+      "brightness": 113.90315348307291,
+      "blur_score": 1698.4761914326984,
+      "is_dark": false,
+      "is_blurry": false,
+      "is_overexposed": false,
+      "is_low_resolution": false,
+      "warnings": []
+    },
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_waves_beach.jpg"
+  },
+  "parameters": {
+    "confidence_threshold": 0.25,
+    "image_size": 640
+  },
+  "counts": {
+    "waste": 0,
+    "non_waste_context": 0,
+    "all_model_detections": 0,
+    "low_confidence_waste": 0
+  },
+  "detections": [],
+  "limitations": [
+    "The trash class is broad; detections are not material-specific.",
+    "A no-detection result does not prove an environment is free of waste.",
+    "Human verification is required before cleanup or research use."
+  ],
+  "environmental_report": "## Environmental observation\n\nNo trash-class objects crossed the selected 25% confidence threshold in this 1280 \u00d7 960 image.\n\n### Interpretation\n\nThis does not prove that the location is free of waste. Small, obscured, blurry, dark, unfamiliar, or below-threshold objects may not be detected.\n\n### Suggested action\n\nReview the original image and try a sharper, well-lit close view. For monitoring, use repeated images from documented locations and have a person verify any findings.\n\n### Scope\n\nAQUALENS detects visible objects assigned to the model's broad **trash** class. It does not identify material types, microplastics, chemical contamination, or the condition of an entire water body from one photograph."
+}

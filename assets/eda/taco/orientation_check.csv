@@ -1,0 +1,5 @@
+file,pillow_width,pillow_height,exif_orientation,format,observation
+taco_71.jpg,480,640,,JPEG,no EXIF orientation tag
+taco_948.jpg,640,480,,JPEG,no EXIF orientation tag
+taco_1285.jpg,480,640,,JPEG,no EXIF orientation tag
+taco_568.jpg,4032,3024,6,JPEG,EXIF orientation 6 rotates the displayed image; browser natural size was 3024x4032
